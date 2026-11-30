@@ -59,7 +59,7 @@ function showSurprise() {
     img.loading = 'lazy';
     frame.appendChild(img);
     const caption = document.createElement('figcaption');
-    caption.textContent = 'Un recuerdo nuestro ♥';
+    caption.textContent = item.imageCaption || 'Un recuerdo nuestro ♥';
     frame.appendChild(caption);
     layout.appendChild(frame);
   }
