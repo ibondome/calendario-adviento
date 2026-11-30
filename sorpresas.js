@@ -16,6 +16,7 @@ Así que espero ser capaz de hacerte sonreír durante estos 24 días y que te gu
 
 Un beso y hasta mañana 🙃`,
     image: "../imagenes/foto-dia-01.jpeg",
+    imageCaption: "Ya se que la foto es de antes aún, pero me gusta mucho, sales muy muy bien❤️",
     imagePosition: "right",
     signature: "Ibon",
     link: "",
