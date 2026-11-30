@@ -22,7 +22,17 @@ Un beso y hasta mañana 🙃`,
     link: "",
     linkText: ""
   },
-  { title: "Una razón para sonreír", text: "Tu sonrisa tiene esa capacidad de mejorar cualquier día. Espero que hoy tengas muchos motivos para enseñármela.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  {
+    title: "Un recuerdo muy chulo 📸",
+    text: `Revisando la galería he encontrado un montón de fotos que me traen muy muy buenos recuerdos contigo, pero hoy quería recordar esta. .
+
+    Me recuerda a uno de esos días que nos quedabamos hasta super tarde hablando, hacías y haces que cuando estoy contigo me olvide de otras cosas y este super a gusto, esos días se me pasaba el tiempo volando, y aunque está mejor hacer lo mismo pero en casa también hecho de menos estar hasta las tantas en un banco tranquilos. Gracias por hacerme pasar estos ratos tan guays, te quiero mucho'. ❤️`,
+    image: "../imagenes/foto-dia-02.jpeg",
+    imageCaption: "[Fecha o lugar de la foto] ♥",
+    imagePosition: "left",
+    link: "",
+    linkText: ""
+  },
   { title: "Un recuerdo nuestro", text: "Aquí puedes escribir un recuerdo bonito que hayáis vivido juntos.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Nuestra canción", text: "Una canción que me recuerda a ti. Dale al enlace y escúchala pensando en nosotros.", image: "", link: "", linkText: "Escuchar nuestra canción ↗" },
   { title: "10 cosas que adoro de ti", text: "1. Tu sonrisa\n2. Tu forma de ser\n3. Cómo me miras\n4. Tu sentido del humor\n5. Tu cariño\n6. Tu voz\n7. Tu forma de abrazarme\n8. Tu energía\n9. Cómo me haces sentir\n10. Todo lo que eres.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
