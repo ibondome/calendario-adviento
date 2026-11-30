@@ -1,0 +1,31 @@
+/*
+  PERSONALIZA AQUÍ LAS 24 SORPRESAS.
+  Edita title y text. image y link son opcionales: deja "" si no los usas.
+  Puedes pegar un enlace público directo a una foto en image.
+*/
+const surprises = [
+  { title: "¡Empieza la magia!", text: "Quería que este diciembre fuera un poquito más especial. Así que he preparado 24 pequeñas sorpresas para ti. La primera es recordarte cuánto te quiero. ❤️", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Una razón para sonreír", text: "Tu sonrisa tiene esa capacidad de mejorar cualquier día. Espero que hoy tengas muchos motivos para enseñármela.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Un recuerdo nuestro", text: "Aquí puedes escribir un recuerdo bonito que hayáis vivido juntos.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Nuestra canción", text: "Una canción que me recuerda a ti. Dale al enlace y escúchala pensando en nosotros.", image: "", link: "", linkText: "Escuchar nuestra canción ↗" },
+  { title: "10 cosas que adoro de ti", text: "1. Tu sonrisa\n2. Tu forma de ser\n3. Cómo me miras\n4. Tu sentido del humor\n5. Tu cariño\n6. Tu voz\n7. Tu forma de abrazarme\n8. Tu energía\n9. Cómo me haces sentir\n10. Todo lo que eres.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Una foto especial", text: "Un momento que quiero guardar siempre.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Vale por un abrazo", text: "Este vale se puede canjear por un abrazo largo, de esos en los que no hace falta decir nada.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Un plan juntos", text: "Hoy toca elegir un plan para hacer juntos. ¡Tú eliges y yo invito!", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Lo que más me gusta de nosotros", text: "Escribe aquí qué es lo que más te gusta de vuestra relación.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Un mensaje para un mal día", text: "Si hoy no es tu día, recuerda que no tienes que poder con todo. Estoy aquí para ti, para escucharte, abrazarte y recordarte lo increíble que eres.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Nuestro próximo destino", text: "Aquí puedes revelar una escapada, una excursión o un lugar al que quieras llevarla.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Un pequeño reto", text: "Reto de hoy: elegir una película, preparar algo rico y disfrutar de una tarde juntos.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Mi momento favorito", text: "Cuenta aquí uno de tus momentos favoritos con ella.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Una playlist para ti", text: "He preparado una lista de canciones para ti.", image: "", link: "", linkText: "Escuchar la playlist ↗" },
+  { title: "Vale por una cita", text: "¡Hoy tienes una cita conmigo! El plan y la hora están por descubrir…", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Lo que quiero vivir contigo", text: "Escribe aquí algunas experiencias, viajes o momentos que te haga ilusión compartir.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Una sorpresa", text: "Aquí puedes poner cualquier sorpresa que hayas preparado.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Tu mejor cualidad", text: "Hay muchísimas cosas especiales en ti, pero hoy quiero recordarte una: [escribe aquí su cualidad].", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Un recuerdo en imágenes", text: "Una foto de uno de nuestros días favoritos.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Vale por mimos", text: "Canjeable por una sesión ilimitada de mimos, besos y caricias. Sin fecha de caducidad.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Una carta para ti", text: "Escribe aquí una carta más larga y personal. ¡Hoy toca ponerse sentimental!", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Casi Navidad", text: "Ya queda muy poquito. Gracias por hacer que tantos días normales se conviertan en días especiales.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Un deseo para nosotros", text: "Escribe aquí un deseo bonito para el futuro de los dos.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Feliz Navidad, mi amor", text: "La última sorpresa… y quizá la más importante: tenerte en mi vida. Gracias por cada risa, cada abrazo y cada momento. Ojalá esta sea una de muchísimas Navidades juntos. Te quiero muchísimo. ❤️", image: "", link: "", linkText: "Abrir mi sorpresa ↗" }
+];

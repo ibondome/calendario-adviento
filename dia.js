@@ -1,0 +1,40 @@
+const params = new URLSearchParams(location.search);
+const day = Number(document.querySelector('.day-shell')?.dataset.day);
+const previewMode = new URLSearchParams(location.search).get('preview') === '1';
+const now = new Date();
+const unlockedDay = previewMode ? 24 : (now.getMonth() === 11 ? Math.min(now.getDate(), 24) : 0);
+const card = document.getElementById('dayCard');
+const openedKey = `advent-opened-${now.getFullYear()}`;
+function safeUrl(value) {
+  try { const url = new URL(value); return ['http:', 'https:'].includes(url.protocol) ? url.href : ''; }
+  catch (e) { return ''; }
+}
+function addSnow() {
+  const snow = document.getElementById('snow');
+  for (let i = 0; i < 32; i++) {
+    const f = document.createElement('span'); f.className = 'flake'; f.textContent = '❄';
+    f.style.left = Math.random() * 100 + '%'; f.style.fontSize = (8 + Math.random() * 10) + 'px';
+    f.style.animationDuration = (9 + Math.random() * 14) + 's'; f.style.animationDelay = (-Math.random() * 20) + 's'; snow.appendChild(f);
+  }
+}
+function showLocked() {
+  card.innerHTML = `<div class="day-kicker">Todavía falta un poquito</div><div class="locked-symbol">🔒</div><h1 class="day-title">Esta sorpresa aún está cerrada</h1><p class="locked-message">Vuelve el día ${day} de diciembre para descubrir lo que he preparado para ti. Las sorpresas tienen su momento. ❤️</p>`;
+}
+function showSurprise() {
+  const item = surprises[day - 1] || { title: `Día ${day}`, text: 'Una sorpresa para ti ❤️' };
+  document.getElementById('dayNumber').textContent = String(day).padStart(2, '0');
+  document.getElementById('dayTitle').textContent = item.title || `Día ${day}`;
+  const content = document.getElementById('dayContent');
+  if (item.text) { const p = document.createElement('p'); p.textContent = item.text; content.appendChild(p); }
+  const imageUrl = item.image && safeUrl(item.image);
+  if (imageUrl) { const img = document.createElement('img'); img.src = imageUrl; img.alt = 'Una sorpresa especial'; img.loading = 'lazy'; content.appendChild(img); }
+  const linkUrl = item.link && safeUrl(item.link);
+  if (linkUrl) { const a = document.createElement('a'); a.className = 'day-link'; a.href = linkUrl; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = item.linkText || 'Abrir mi sorpresa ↗'; content.appendChild(a); }
+  let opened = [];
+  try { opened = JSON.parse(localStorage.getItem(openedKey) || '[]'); } catch (e) { opened = []; }
+  if (!opened.includes(day)) { opened.push(day); localStorage.setItem(openedKey, JSON.stringify(opened)); }
+}
+addSnow();
+if (!Number.isInteger(day) || day < 1 || day > 24) { showLocked(); }
+else if (day > unlockedDay) { showLocked(); }
+else { showSurprise(); }

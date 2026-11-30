@@ -1,0 +1,26 @@
+CALENDARIO DE ADVIENTO - INSTRUCCIONES
+
+1) Sube TODO el contenido de esta carpeta al repositorio de GitHub, manteniendo esta estructura:
+   index.html
+   styles.css
+   sorpresas.js
+   calendar.js
+   dia.js
+   dias/dia-01.html ... dias/dia-24.html
+
+2) En GitHub, puedes borrar los archivos antiguos y subir estos archivos nuevos. index.html debe quedar en la raíz.
+
+3) Para personalizar las 24 sorpresas, abre sorpresas.js y edita los objetos del array `surprises`:
+   - title: título de la sorpresa
+   - text: mensaje (usa \n para saltos de línea)
+   - image: URL pública directa de una fotografía, o "" si no hay foto
+   - link: enlace a una canción, vídeo, álbum, etc., o "" si no hay enlace
+   - linkText: texto del enlace
+
+4) La fecha de desbloqueo se basa en la fecha local del dispositivo: día 1 se abre el 1 de diciembre, etc. Antes de diciembre están todas bloqueadas.
+
+5) Cada día tiene su propia URL: /dias/dia-01.html, /dias/dia-02.html, etc. Si se intenta abrir directamente antes de su fecha, aparece una pantalla de candado.
+
+6) Para probar todo sin esperar a diciembre, añade ?preview=1 al final de la dirección: /calendario-adviento/?preview=1. En ese modo se desbloquean las 24 casillas para hacer pruebas. Las direcciones normales siguen respetando el calendario.
+
+NOTA: es un bloqueo sencillo del lado del navegador, no un sistema de seguridad. Alguien con conocimientos puede alterar el reloj o el código. El repositorio público permite ver el código y los contenidos, aunque la web bloquee la apertura visual.

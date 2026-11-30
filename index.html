@@ -1,236 +1,31 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#451d2b">
-<title>Espero que te guste ❤️</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
-:root{--wine:#4b1f2d;--wine2:#6c2c3c;--cream:#fff8ed;--gold:#d8b778;--ink:#3b2730;--muted:#987d7c}
-*{box-sizing:border-box}
-body{margin:0;color:var(--cream);font-family:'DM Sans',sans-serif;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#713849 0,#4b1f2d 48%,#28131d 100%);overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:37px 37px}
-.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:1}
-.flake{position:absolute;top:-20px;color:#fff8e9;opacity:.7;animation:fall linear infinite}
-@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-.lights{display:flex;justify-content:center;gap:26px;padding:17px 10px 0;max-width:680px;margin:auto}
-.bulb{width:9px;height:15px;border-radius:50% 50% 45% 45%;background:#f5d58b;box-shadow:0 0 14px 4px #f5d58b88;animation:twinkle 2s infinite alternate}
-.bulb:nth-child(3n){background:#e8a4a4;box-shadow:0 0 14px 4px #e8a4a488;animation-delay:.7s}
-.bulb:nth-child(2n){animation-delay:1.2s}
-@keyframes twinkle{to{opacity:.48;filter:brightness(.7)}}
-header{text-align:center;padding:35px 20px 24px;position:relative;z-index:2}
-.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:10px;color:#e3c995;font-weight:700}
-h1{font-family:'Playfair Display',serif;font-size:clamp(39px,8vw,68px);font-weight:500;line-height:1.08;margin:14px 0 10px}
-.subtitle{color:#ead9d0;font-size:14px;line-height:1.7;max-width:440px;margin:0 auto}
-.date-pill{display:inline-flex;align-items:center;gap:8px;border:1px solid #d8b77866;border-radius:30px;padding:8px 15px;margin-top:20px;color:#f0d7a8;font-size:11px;letter-spacing:.08em}
-main{max-width:1000px;margin:0 auto;padding:10px 22px 65px;position:relative;z-index:2}
-.progress-wrap{max-width:500px;margin:0 auto 28px;text-align:center}
-.progress-label{font-size:11px;color:#e9d8d0;margin-bottom:9px}
-.progress-track{height:4px;background:#ffffff20;border-radius:9px;overflow:hidden}
-.progress-fill{height:100%;width:0;background:linear-gradient(90deg,#c59b5e,#f5dfac);border-radius:9px;transition:width .5s}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;max-width:780px;margin:auto}
-.door{min-height:145px;border:1px solid #d8b77877;border-radius:13px;background:linear-gradient(145deg,#79394a,#542332 75%);color:var(--cream);position:relative;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;box-shadow:0 8px 18px #170b1038;transition:transform .22s,box-shadow .22s,border-color .22s;padding:12px}
-.door:before{content:"";position:absolute;inset:6px;border:1px solid #e8ca9270;border-radius:8px;pointer-events:none}
-.door:not(:disabled):hover{transform:translateY(-5px);box-shadow:0 14px 25px #170b1055;border-color:#f1d59d}
-.door:disabled{cursor:not-allowed;filter:saturate(.68);opacity:.83;background:linear-gradient(145deg,#49313a,#38232d)}
-.door.opened{background:linear-gradient(145deg,#d9bd8c,#b58d5b);color:#40232b;border-color:#f4dfb8}
-.door.opened:before{border-color:#fff1cf}
-.number{font-family:'Playfair Display',serif;font-size:42px;line-height:1;font-weight:600}
-.door-icon{font-size:21px;line-height:1}
-.door-caption{font-size:10px;letter-spacing:.11em;text-transform:uppercase;opacity:.9}
-.lock{font-size:15px;position:absolute;top:14px;right:17px;opacity:.85}
-.door.opened .lock{display:none}
-.note{text-align:center;color:#e4cfc8;font-size:11px;margin:24px auto 0;line-height:1.7}
-footer{text-align:center;padding:0 20px 35px;color:#c5a9a2;font-size:11px;position:relative;z-index:2}
-footer span{color:#e5c58b}
-.modal{position:fixed;inset:0;background:#160c12c9;display:none;align-items:center;justify-content:center;padding:18px;z-index:10;backdrop-filter:blur(7px)}
-.modal.show{display:flex}
-.modal-card{background:var(--cream);color:var(--ink);width:min(520px,100%);max-height:88vh;overflow:auto;border-radius:18px;padding:34px 30px 28px;text-align:center;position:relative;box-shadow:0 25px 80px #0007;animation:appear .3s ease}
-@keyframes appear{from{transform:translateY(15px) scale(.97);opacity:0}to{transform:none;opacity:1}}
-.close{position:absolute;right:15px;top:12px;border:0;background:transparent;color:#80646a;font-size:25px;cursor:pointer}
-.modal-kicker{color:#a27c49;letter-spacing:.22em;text-transform:uppercase;font-size:10px;font-weight:700}
-.modal-day{font-family:'Playfair Display',serif;font-size:48px;color:#9b6b48;margin:8px 0}
-.modal-title{font-family:'Playfair Display',serif;font-size:29px;font-weight:500;margin:0 0 14px}
-.modal-content{font-size:14px;line-height:1.8;color:#654f51;white-space:pre-wrap;overflow-wrap:anywhere}
-.modal-content img{max-width:100%;height:auto;border-radius:10px;margin-top:15px}
-.modal-content a{color:#8c4a56;font-weight:700}
-.modal-content video{max-width:100%;border-radius:10px}
-.modal-content iframe{width:100%;min-height:240px;border:0;border-radius:10px}
-.modal-heart{font-size:25px;margin-top:20px}
-@media(min-width:700px){.grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}.door{min-height:155px}}
-@media(max-width:430px){.grid{gap:9px}.door{min-height:112px;padding:8px}.number{font-size:34px}.door-caption{font-size:8px}.lock{top:11px;right:12px;font-size:13px}header{padding-top:27px}.modal-card{padding:30px 21px 24px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#451d2b">
+  <title>Un diciembre para ti ♥</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="snow" id="snow"></div>
-<div class="lights" aria-hidden="true">
-  <i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i>
-</div>
-<header>
-  <div class="eyebrow">Una pequeña sorpresa cada día</div>
-  <h1>Una sorpresa<br>para ti <span style="color:#e8c98f">♥</span></h1>
-  <p class="subtitle">24 días para navidad, espero que esto te anime un poco y te saque una sonrisa cada día, que ya sabes que así estás más guapa😊</p>
-  <div class="date-pill">✧ 1 — 24 DE DICIEMBRE ✧</div>
-</header>
-<main>
-  <div class="progress-wrap">
-    <div class="progress-label" id="progressLabel">Espero que te guste mucho</div>
-    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
-  </div>
-  <section class="grid" id="calendar" aria-label="Calendario de Adviento"></section>
-  <p class="note">Cada ventanita se puede abrir en su día<br>no seas impaciente.😜 ✨</p>
-</main>
-<footer>Hecho con <span>♥</span>, te quiero mucho Ayala.</footer>
-
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-  <div class="modal-card">
-    <button class="close" id="close" aria-label="Cerrar">×</button>
-    <div class="modal-kicker">Una sorpresa para ti</div>
-    <div class="modal-day" id="modalDay">01</div>
-    <h2 class="modal-title" id="modalTitle"></h2>
-    <div class="modal-content" id="modalContent"></div>
-    <div class="modal-heart">♥</div>
-  </div>
-</div>
-
-<script>
-/* =========================================================
-   PERSONALIZA AQUÍ TUS 24 SORPRESAS
-   ---------------------------------------------------------
-   Para cada día cambia:
-   title: el título que verá al abrir la casilla.
-   text:  el mensaje o dedicatoria.
-   image: URL de una foto (opcional).
-   link:  URL de una canción, vídeo, álbum, etc. (opcional).
-
-   Puedes dejar image y link vacíos si no los necesitas.
-   Para añadir una foto, sube la imagen a internet y pega
-   su enlace directo en "image".
-   ========================================================= */
-const surprises = [
-  { title:"¡Empieza la magia!", text:"Quería que este diciembre fuera un poquito más especial. Así que he preparado 24 pequeñas sorpresas para ti. La primera es recordarte cuánto te quiero. ❤️" },
-  { title:"Una razón para sonreír", text:"Tu sonrisa tiene esa capacidad de mejorar cualquier día. Espero que hoy tengas muchos motivos para enseñármela." },
-  { title:"Un recuerdo nuestro", text:"Aquí puedes escribir un recuerdo bonito que hayáis vivido juntos." },
-  { title:"Nuestra canción", text:"Una canción que me recuerda a ti. Dale al enlace y escúchala pensando en nosotros.", link:"" },
-  { title:"10 cosas que adoro de ti", text:"1. Tu sonrisa\n2. Tu forma de ser\n3. Cómo me miras\n4. Tu sentido del humor\n5. Tu cariño\n6. Tu voz\n7. Tu forma de abrazarme\n8. Tu energía\n9. Cómo me haces sentir\n10. Todo lo que eres." },
-  { title:"Una foto especial", text:"Un momento que quiero guardar siempre.", image:"" },
-  { title:"Vale por un abrazo", text:"Este vale se puede canjear por un abrazo largo, de esos en los que no hace falta decir nada." },
-  { title:"Un plan juntos", text:"Hoy toca elegir un plan para hacer juntos. ¡Tú eliges y yo invito!" },
-  { title:"Lo que más me gusta de nosotros", text:"Escribe aquí qué es lo que más te gusta de vuestra relación." },
-  { title:"Un mensaje para un mal día", text:"Si hoy no es tu día, recuerda que no tienes que poder con todo. Estoy aquí para ti, para escucharte, abrazarte y recordarte lo increíble que eres." },
-  { title:"Nuestro próximo destino", text:"Aquí puedes revelar una escapada, una excursión o un lugar al que quieras llevarla." },
-  { title:"Un pequeño reto", text:"Reto de hoy: elegir una película, preparar algo rico y disfrutar de una tarde juntos." },
-  { title:"Mi momento favorito", text:"Cuenta aquí uno de tus momentos favoritos con ella." },
-  { title:"Una playlist para ti", text:"He preparado una lista de canciones para ti.", link:"" },
-  { title:"Vale por una cita", text:"¡Hoy tienes una cita conmigo! El plan y la hora están por descubrir…" },
-  { title:"Lo que quiero vivir contigo", text:"Escribe aquí algunas experiencias, viajes o momentos que te haga ilusión compartir." },
-  { title:"Una sorpresa", text:"Aquí puedes poner cualquier sorpresa que hayas preparado." },
-  { title:"Tu mejor cualidad", text:"Hay muchísimas cosas especiales en ti, pero hoy quiero recordarte una: [escribe aquí su cualidad]." },
-  { title:"Un recuerdo en imágenes", text:"Una foto de uno de nuestros días favoritos.", image:"" },
-  { title:"Vale por mimos", text:"Canjeable por una sesión ilimitada de mimos, besos y caricias. Sin fecha de caducidad." },
-  { title:"Una carta para ti", text:"Escribe aquí una carta más larga y personal. ¡Hoy toca ponerse sentimental!" },
-  { title:"Casi Navidad", text:"Ya queda muy poquito. Gracias por hacer que tantos días normales se conviertan en días especiales." },
-  { title:"Un deseo para nosotros", text:"Escribe aquí un deseo bonito para el futuro de los dos." },
-  { title:"Feliz Navidad, mi amor", text:"La última sorpresa… y quizá la más importante: tenerte en mi vida. Gracias por cada risa, cada abrazo y cada momento. Ojalá esta sea una de muchísimas Navidades juntos. Te quiero muchísimo. ❤️" }
-];
-
-/* El calendario usa la fecha local del dispositivo.
-   Antes del 1 de diciembre no se abre ninguna casilla;
-   después del 24, las 24 quedan disponibles. */
-const calendar = document.getElementById('calendar');
-const modal = document.getElementById('modal');
-const modalDay = document.getElementById('modalDay');
-const modalTitle = document.getElementById('modalTitle');
-const modalContent = document.getElementById('modalContent');
-const progressLabel = document.getElementById('progressLabel');
-const progressFill = document.getElementById('progressFill');
-const today = new Date();
-const year = today.getFullYear();
-const month = today.getMonth(); // diciembre = 11
-const date = today.getDate();
-const isDecember = month === 11;
-const unlockedDay = month > 11 ? 24 : (isDecember ? Math.min(date,24) : 0);
-const storageKey = `advent-opened-${year}`;
-let opened = [];
-try { opened = JSON.parse(localStorage.getItem(storageKey) || '[]'); } catch(e) { opened = []; }
-
-function safeUrl(url) {
-  try { const u = new URL(url); return ['http:','https:'].includes(u.protocol) ? u.href : ''; }
-  catch(e) { return ''; }
-}
-function openSurprise(day) {
-  if (day > unlockedDay) return;
-  const item = surprises[day-1] || {title:"Una sorpresa para ti",text:"Te quiero ❤️"};
-  modalDay.textContent = String(day).padStart(2,'0');
-  modalTitle.textContent = item.title || `Día ${day}`;
-  modalContent.replaceChildren();
-  if (item.text) {
-    const p = document.createElement('p');
-    p.textContent = item.text;
-    modalContent.appendChild(p);
-  }
-  const imageUrl = item.image && safeUrl(item.image);
-  if (imageUrl) {
-    const img = document.createElement('img');
-    img.src = imageUrl; img.alt = "Una sorpresa especial"; img.loading = "lazy";
-    modalContent.appendChild(img);
-  }
-  const linkUrl = item.link && safeUrl(item.link);
-  if (linkUrl) {
-    const a = document.createElement('a');
-    a.href = linkUrl; a.target = '_blank'; a.rel = 'noopener noreferrer';
-    a.textContent = "Abrir mi sorpresa ↗";
-    modalContent.appendChild(a);
-  }
-  if (!opened.includes(day)) {
-    opened.push(day);
-    localStorage.setItem(storageKey, JSON.stringify(opened));
-    render();
-  }
-  modal.classList.add('show');
-}
-function render() {
-  calendar.replaceChildren();
-  for (let day=1; day<=24; day++) {
-    const locked = day > unlockedDay;
-    const wasOpened = opened.includes(day);
-    const button = document.createElement('button');
-    button.className = 'door' + (wasOpened ? ' opened' : '');
-    button.disabled = locked;
-    button.setAttribute('aria-label', locked ? `Día ${day}, bloqueado` : `Abrir día ${day}`);
-    const lock = document.createElement('span');
-    lock.className='lock'; lock.textContent='🔒';
-    const icon = document.createElement('span');
-    icon.className='door-icon'; icon.textContent = locked ? '✧' : (wasOpened ? '♥' : '✦');
-    const number = document.createElement('span');
-    number.className='number'; number.textContent=String(day).padStart(2,'0');
-    const caption = document.createElement('span');
-    caption.className='door-caption'; caption.textContent = locked ? 'Muy pronto' : (wasOpened ? 'Descubierto' : 'Abrir');
-    button.append(lock,icon,number,caption);
-    if (!locked) button.addEventListener('click',()=>openSurprise(day));
-    calendar.appendChild(button);
-  }
-  const count = opened.length;
-  progressLabel.textContent = count ? `${count} de 24 sorpresas descubiertas` : (unlockedDay ? '¡Ya puedes empezar a descubrir tus sorpresas!' : 'Ya queda poco para navidad!!!');
-  progressFill.style.width = `${Math.min(100,count/24*100)}%`;
-}
-function closeModal(){modal.classList.remove('show')}
-document.getElementById('close').addEventListener('click',closeModal);
-modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
-render();
-
-/* Nieve ligera */
-const snow = document.getElementById('snow');
-for(let i=0;i<32;i++){
-  const f=document.createElement('span'); f.className='flake'; f.textContent='❄';
-  f.style.left=Math.random()*100+'%';
-  f.style.fontSize=(8+Math.random()*10)+'px';
-  f.style.animationDuration=(9+Math.random()*14)+'s';
-  f.style.animationDelay=(-Math.random()*20)+'s';
-  snow.appendChild(f);
-}
-</script>
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <header class="hero">
+    <div class="eyebrow">Una pequeña sorpresa cada día</div>
+    <h1>Un diciembre<br>para ti <span>♥</span></h1>
+    <p class="subtitle">24 días, 24 sorpresas y un montón de razones para sonreír. He preparado algo para ti… ¿te atreves a descubrirlo?</p>
+    <div class="date-pill">✧ 1 — 24 DE DICIEMBRE ✧</div>
+  </header>
+  <main class="main-wrap">
+    <section class="progress-wrap">
+      <div class="progress-label" id="progressLabel">Tu aventura está a punto de comenzar</div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    </section>
+    <section class="grid" id="calendar" aria-label="Calendario de Adviento"></section>
+    <p class="note">Cada ventanita se abrirá cuando llegue su día.<br>Sin prisas… las mejores cosas se hacen esperar. ✨</p>
+  </main>
+  <footer>Hecho con <span>♥</span>, especialmente para ti.</footer>
+  <script src="sorpresas.js"></script>
+  <script src="calendar.js"></script>
 </body>
 </html>
