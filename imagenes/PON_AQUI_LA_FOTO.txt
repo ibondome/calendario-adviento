@@ -1,0 +1,3 @@
+Sube aquí la fotografía del día 1 y llámala exactamente foto-dia-01.jpg.
+La ruta ya está configurada en sorpresas.js.
+También puedes usar .png o .webp, pero recuerda actualizar el nombre en image.
