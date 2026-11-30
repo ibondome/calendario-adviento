@@ -15,7 +15,7 @@ Desde entonces te has convertido en una persona súper especial para mí. Haces 
 Así que espero ser capaz de hacerte sonreír durante estos 24 días y que te guste mucho.
 
 Un beso y hasta mañana 🙃`,
-    image: "../imagenes/foto-dia-01.jpg",
+    image: "../imagenes/foto-dia-01.jpeg",
     imagePosition: "right",
     signature: "Ibon",
     link: "",
