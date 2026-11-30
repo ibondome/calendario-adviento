@@ -1,2 +1,0 @@
-# calendario-adviento
-Calendario Ayala
