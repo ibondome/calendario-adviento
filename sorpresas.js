@@ -4,7 +4,23 @@
   Puedes pegar un enlace público directo a una foto en image.
 */
 const surprises = [
-  { title: "¡Empieza la magia!", text: "Quería que este diciembre fuera un poquito más especial. Así que he preparado 24 pequeñas sorpresas para ti. La primera es recordarte cuánto te quiero. ❤️", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  {
+    title: "¡Para Ayala!",
+    text: `Ya sé que tú eres la creativa de la relación, pero para no quedarme tan atrás en ese sentido, con el apoyo de las ideas de mi súper algoritmo de TikTok, te he creado este calendario con el objetivo de sacarte una sonrisa todos los días hasta Navidad.
+
+Quería empezar haciendo un recap de nuestra relación, empezando desde otro día 1: el 1 de marzo. Un día muy especial para los dos, cuando dimos (o di 😜) el primer paso para que nuestra relación empezara poco a poco.
+
+Desde entonces te has convertido en una persona súper especial para mí. Haces que mis días sean mejores y, cuando estoy contigo, no me sale otra cosa que sonreír. Eso es algo que te agradezco muchísimo.
+
+Así que espero ser capaz de hacerte sonreír durante estos 24 días y que te guste mucho.
+
+Un beso y hasta mañana 🙃`,
+    image: "../imagenes/foto-dia-01.jpg",
+    imagePosition: "right",
+    signature: "Ibon",
+    link: "",
+    linkText: ""
+  },
   { title: "Una razón para sonreír", text: "Tu sonrisa tiene esa capacidad de mejorar cualquier día. Espero que hoy tengas muchos motivos para enseñármela.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Un recuerdo nuestro", text: "Aquí puedes escribir un recuerdo bonito que hayáis vivido juntos.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Nuestra canción", text: "Una canción que me recuerda a ti. Dale al enlace y escúchala pensando en nosotros.", image: "", link: "", linkText: "Escuchar nuestra canción ↗" },

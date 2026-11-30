@@ -4,3 +4,25 @@
 /* Página individual */
 .day-shell{position:relative;z-index:2;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:0 20px 40px}.day-card{width:min(650px,100%);margin:35px auto 25px;background:var(--cream);color:var(--ink);border-radius:20px;padding:clamp(25px,6vw,48px);text-align:center;box-shadow:0 25px 80px #170b1055}.day-kicker{color:#a27c49;letter-spacing:.22em;text-transform:uppercase;font-size:10px;font-weight:700}.day-number{font-family:'Playfair Display',serif;font-size:64px;color:#b38a58;margin:8px 0}.day-title{font-family:'Playfair Display',serif;font-size:clamp(27px,5vw,38px);font-weight:500;margin:0 0 17px}.day-content{font-size:15px;line-height:1.85;color:#654f51;white-space:pre-wrap;overflow-wrap:anywhere}.day-content img{max-width:100%;height:auto;border-radius:12px;margin:20px auto 0;display:block}.day-link{display:inline-block;margin-top:20px;color:#8c4a56;font-weight:700;text-decoration:none;border:1px solid #c9a77c;border-radius:30px;padding:11px 18px}.day-link:hover{background:#f4eadb}.heart{font-size:27px;color:#9b5964;margin-top:23px}.back-link{display:inline-block;color:#f1d9b0;text-decoration:none;border:1px solid #d8b77888;padding:11px 18px;border-radius:30px;font-size:12px;letter-spacing:.04em}.back-link:hover{background:#ffffff14}.locked-message{font-size:14px;line-height:1.8;color:#654f51}.locked-symbol{font-size:45px;margin:12px 0}
 @media(min-width:700px){.grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}.door{min-height:155px}}@media(max-width:430px){.grid{gap:9px}.door{min-height:112px;padding:8px}.number{font-size:34px}.door-caption{font-size:8px}.lock{top:11px;right:12px;font-size:13px}.hero{padding-top:27px}.day-card{margin-top:22px}}
+
+/* Carta romántica con fotografía lateral */
+.day-card:has(.letter-layout){width:min(980px,100%);padding:clamp(20px,4vw,42px);background:#fff8ed url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.045'/%3E%3C/svg%3E");border:1px solid #e7d4b8;border-radius:5px;box-shadow:0 24px 70px #170b1055,0 0 0 7px #fff8ed18}
+.day-card:has(.letter-layout):before{content:'♥  ✧  ♥';display:block;color:#b78a65;letter-spacing:.55em;font-size:13px;margin:0 0 18px}
+.day-card:has(.letter-layout) .day-kicker{color:#a47752}
+.day-card:has(.letter-layout) .day-number{font-size:48px;color:#b98c5d;margin:0 0 5px}
+.day-card:has(.letter-layout) .day-title{color:#592d39;margin-bottom:25px}
+.day-content{font-size:15px;line-height:1.85;color:#654f51;overflow-wrap:anywhere}
+.surprise-layout{display:grid;grid-template-columns:1fr;gap:22px;align-items:center;text-align:left}
+.surprise-layout.has-photo{grid-template-columns:minmax(0, .9fr) minmax(0, 1.1fr)}
+.surprise-layout.photo-left .letter-photo-frame{order:-1}
+.letter-paper{position:relative;padding:clamp(20px,3vw,34px);background:#fffdf7;border:1px solid #eadcc7;box-shadow:0 5px 18px #68472a10}
+.letter-paper:before{content:'❧';position:absolute;top:8px;right:14px;color:#c5a27c;font-size:23px}
+.letter-text{font-family:'Playfair Display',Georgia,serif;font-size:clamp(15px,1.7vw,18px);line-height:1.9;color:#574047;white-space:normal}
+.letter-text p{margin:0 0 1.15em}
+.letter-text p:last-child{margin-bottom:0}
+.letter-signature{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:27px;color:#8b4e5c;text-align:right;margin:20px 8px 0}
+.letter-photo-frame{margin:0;padding:10px 10px 17px;background:#fff;border:1px solid #e7dfd4;box-shadow:0 9px 22px #4c263018;transform:rotate(-1.5deg)}
+.letter-photo-frame img{display:block;width:100%;height:clamp(240px,36vw,430px);object-fit:cover;border-radius:1px}
+.letter-photo-frame figcaption{text-align:center;font-family:'Playfair Display',Georgia,serif;font-style:italic;color:#8b6870;font-size:14px;padding-top:12px}
+.day-card:has(.letter-layout) .heart{color:#a75c69;margin-top:22px}
+@media(max-width:680px){.surprise-layout.has-photo{grid-template-columns:1fr}.letter-photo-frame{max-width:390px;width:90%;margin:4px auto 0}.letter-photo-frame img{height:320px}.surprise-layout.photo-left .letter-photo-frame{order:0}.letter-paper{padding:22px 19px}}

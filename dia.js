@@ -25,11 +25,54 @@ function showSurprise() {
   document.getElementById('dayNumber').textContent = String(day).padStart(2, '0');
   document.getElementById('dayTitle').textContent = item.title || `Día ${day}`;
   const content = document.getElementById('dayContent');
-  if (item.text) { const p = document.createElement('p'); p.textContent = item.text; content.appendChild(p); }
-  const imageUrl = item.image && safeUrl(item.image);
-  if (imageUrl) { const img = document.createElement('img'); img.src = imageUrl; img.alt = 'Una sorpresa especial'; img.loading = 'lazy'; content.appendChild(img); }
+  content.replaceChildren();
+
+  const imageUrl = item.image && safeUrl(new URL(item.image, location.href).href);
+  const hasPhoto = Boolean(imageUrl);
+  const isLetter = day === 1 || item.signature;
+  const layout = document.createElement('div');
+  layout.className = `surprise-layout${hasPhoto ? ' has-photo' : ''}${item.imagePosition === 'left' ? ' photo-left' : ''}${isLetter ? ' letter-layout' : ''}`;
+
+  const paper = document.createElement('div');
+  paper.className = 'letter-paper';
+  const text = document.createElement('div');
+  text.className = 'letter-text';
+  (item.text || '').split(/\n\s*\n/).forEach(paragraph => {
+    if (!paragraph.trim()) return;
+    const p = document.createElement('p');
+    p.textContent = paragraph.trim();
+    text.appendChild(p);
+  });
+  paper.appendChild(text);
+  if (item.signature) {
+    const signature = document.createElement('div');
+    signature.className = 'letter-signature';
+    signature.textContent = item.signature;
+    paper.appendChild(signature);
+  }
+  if (hasPhoto) {
+    const frame = document.createElement('figure');
+    frame.className = 'letter-photo-frame';
+    const img = document.createElement('img');
+    img.src = imageUrl;
+    img.alt = 'Un recuerdo especial';
+    img.loading = 'lazy';
+    frame.appendChild(img);
+    const caption = document.createElement('figcaption');
+    caption.textContent = 'Un recuerdo nuestro ♥';
+    frame.appendChild(caption);
+    layout.appendChild(frame);
+  }
+  layout.appendChild(paper);
+  content.appendChild(layout);
+
   const linkUrl = item.link && safeUrl(item.link);
-  if (linkUrl) { const a = document.createElement('a'); a.className = 'day-link'; a.href = linkUrl; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = item.linkText || 'Abrir mi sorpresa ↗'; content.appendChild(a); }
+  if (linkUrl) {
+    const a = document.createElement('a');
+    a.className = 'day-link'; a.href = linkUrl; a.target = '_blank';
+    a.rel = 'noopener noreferrer'; a.textContent = item.linkText || 'Abrir mi sorpresa ↗';
+    content.appendChild(a);
+  }
   let opened = [];
   try { opened = JSON.parse(localStorage.getItem(openedKey) || '[]'); } catch (e) { opened = []; }
   if (!opened.includes(day)) { opened.push(day); localStorage.setItem(openedKey, JSON.stringify(opened)); }

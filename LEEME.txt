@@ -24,3 +24,10 @@ CALENDARIO DE ADVIENTO - INSTRUCCIONES
 6) Para probar todo sin esperar a diciembre, añade ?preview=1 al final de la dirección: /calendario-adviento/?preview=1. En ese modo se desbloquean las 24 casillas para hacer pruebas. Las direcciones normales siguen respetando el calendario.
 
 NOTA: es un bloqueo sencillo del lado del navegador, no un sistema de seguridad. Alguien con conocimientos puede alterar el reloj o el código. El repositorio público permite ver el código y los contenidos, aunque la web bloquee la apertura visual.
+
+DÍA 1: CARTA CON FOTO LATERAL
+- Sube una foto a la carpeta imagenes con el nombre foto-dia-01.jpg.
+- La configuración ya está en sorpresas.js: image: "../imagenes/foto-dia-01.jpg".
+- Para poner la foto a la izquierda, cambia imagePosition: "right" por imagePosition: "left".
+- La firma se controla con signature: "Ibon".
+- Escribe los párrafos en text usando una plantilla de texto entre comillas invertidas (`...`) y separa párrafos con una línea en blanco.
