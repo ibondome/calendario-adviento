@@ -28,7 +28,7 @@ Un beso y hasta mañana 🙃`,
 
 Me recuerda a uno de esos días que nos quedábamos hasta super tarde hablando. Hacías y haces que cuando estoy contigo me olvide de otras cosas y esté super a gusto; esos días se me pasaba el tiempo volando, y aunque está mejor hacer lo mismo pero en casa, también echo de menos estar hasta las tantas en un banco tranquilos. Gracias por hacerme pasar estos ratos tan guays, te quiero mucho. ❤️`,
     image: "../imagenes/foto-dia-02.jpeg",
-    imageCaption: "Cuando estabas aún de mudanza ♥",
+    imageCaption: "11/5 Cuando estabas aún de mudanza  ♥",
     imagePosition: "left",
     link: "",
     linkText: ""
