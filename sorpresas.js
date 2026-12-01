@@ -54,11 +54,11 @@ Para que no sea yo el único que piensa, voy a hacerte trabajar un poco y quiero
     text: `Hoy se me ha ocurrido hacer un top de mis fotos favoritas de cada tipo, todas son recuerdos muy chulos y seguro que tenemos muchos más:`,
     image: "",
     gallery: [
-      { src: "../imagenes/foto-dia-04-1.jpeg", caption: "1. La que más me gusta❤️", description: "Aquí comenta lo absurda o improvisada que fue esta foto." },
-      { src: "../imagenes/foto-dia-04-2.jpeg", caption: "2. La que más gracia me hace ",description: "Aquí comenta lo absurda o improvisada que fue esta foto." },
-      { src: "../imagenes/foto-dia-04-3.jpeg", caption: "3. Una que no sé porque pero me gusta mucho", description: "Aquí comenta lo absurda o improvisada que fue esta foto." },
-      { src: "../imagenes/foto-dia-04-4.jpeg", caption: "4. En la que mejor sales ", description: "Aquí comenta lo absurda o improvisada que fue esta foto." },
-      { src: "../imagenes/foto-dia-04-5.jpeg", caption: "5. El mejor plan✨",description: "Aquí comenta lo absurda o improvisada que fue esta foto." }
+      { src: "../imagenes/foto-dia-04-1.jpeg", caption: "1. La que más me gusta❤️", description: "Es difícil elegir una favorita, pero bueno esta es una de las que más me gusta, por algo la tengo en mi cuarto😊" },
+      { src: "../imagenes/foto-dia-04-2.jpeg", caption: "2. La que más gracia me hace ",description: "Que duro que no me dejas ser cariñoso😜" },
+      { src: "../imagenes/foto-dia-04-3.jpeg", caption: "3. Una que no sé porque pero me gusta mucho", description: "Es bastante random la foto pero no sé porque me hace sonreír cuando la veo, está muy guay" },
+      { src: "../imagenes/foto-dia-04-4.jpeg", caption: "4. En la que mejor sales ", description: "De la primera vez que fuimos al sunset, un día muy guay y la foto también, para sorpresa de nadie, sales muy guapa." },
+      { src: "../imagenes/foto-dia-04-5.jpeg", caption: "5. El mejor plan✨",description: "La verdad que el plan que elegiste estuvo muy guay, no me puedo quejar y encima sacamos recuerdos tan chulos como este, te quieroooooo❤️" }
     ],
     link: "",
     linkText: ""
