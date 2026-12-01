@@ -49,7 +49,20 @@ Para que no sea yo el único que piensa, voy a hacerte trabajar un poco y quiero
     link: "",
     linkText: ""
   },
-  { title: "Nuestra canción", text: "Una canción que me recuerda a ti. Dale al enlace y escúchala pensando en nosotros.", image: "", link: "", linkText: "Escuchar nuestra canción ↗" },
+ {
+    title: "Nuestro Top 5 de fotos 🏆📸",
+    text: `Hoy se me ha ocurrido hacer un top de mis fotos favoritas de cada tipo, todas son recuerdos muy chulos y seguro que tenemos muchos más:`,
+    image: "",
+    gallery: [
+      { src: "../imagenes/foto-dia-04-1.jpeg", caption: "1. La que más me gusta❤️", description: "Aquí comenta lo absurda o improvisada que fue esta foto." },
+      { src: "../imagenes/foto-dia-04-2.jpeg", caption: "2. La que más gracia me hace ",description: "Aquí comenta lo absurda o improvisada que fue esta foto." },
+      { src: "../imagenes/foto-dia-04-3.jpeg", caption: "3. Una que no sé porque pero me gusta mucho", description: "Aquí comenta lo absurda o improvisada que fue esta foto." },
+      { src: "../imagenes/foto-dia-04-4.jpeg", caption: "4. En la que mejor sales ", description: "Aquí comenta lo absurda o improvisada que fue esta foto." },
+      { src: "../imagenes/foto-dia-04-5.jpeg", caption: "5. El mejor plan✨",description: "Aquí comenta lo absurda o improvisada que fue esta foto." }
+    ],
+    link: "",
+    linkText: ""
+  },
   { title: "10 cosas que adoro de ti", text: "1. Tu sonrisa\n2. Tu forma de ser\n3. Cómo me miras\n4. Tu sentido del humor\n5. Tu cariño\n6. Tu voz\n7. Tu forma de abrazarme\n8. Tu energía\n9. Cómo me haces sentir\n10. Todo lo que eres.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Una foto especial", text: "Un momento que quiero guardar siempre.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Vale por un abrazo", text: "Este vale se puede canjear por un abrazo largo, de esos en los que no hace falta decir nada.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
