@@ -33,7 +33,7 @@ Me recuerda a uno de esos días que nos quedábamos hasta super tarde hablando. 
     link: "",
     linkText: ""
   },
-  { {
+  { 
     title: "3 cosas antes de que acabe el año ✨",
     text: `Como ya estamos en diciembre y este año has hecho que se me pase super rápido. Ya que es día 3, he pensado en 3 cosas que quiero hacer contigo antes de que termine este año tan guay gracias a ti:
 
