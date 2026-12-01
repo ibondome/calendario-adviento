@@ -63,13 +63,13 @@ function showSurprise() {
     frame.appendChild(caption);
     layout.appendChild(frame);
   }
-  if (Array.isArray(item.gallery)) {
+if (Array.isArray(item.gallery)) {
     item.gallery.forEach(pic => {
       const picUrl = pic.src && safeUrl(new URL(pic.src, location.href).href);
       if (!picUrl) return;
       const fig = document.createElement('figure');
       fig.className = 'letter-photo-frame';
-      fig.style.marginTop = '16px';
+      fig.style.marginTop = '24px';
       const img = document.createElement('img');
       img.src = picUrl;
       img.alt = pic.caption || 'Recuerdo';
@@ -81,6 +81,14 @@ function showSurprise() {
         fig.appendChild(cap);
       }
       paper.appendChild(fig);
+
+      if (pic.description) {
+        const desc = document.createElement('p');
+        desc.textContent = pic.description;
+        desc.style.marginTop = '10px';
+        desc.style.marginBottom = '24px';
+        paper.appendChild(desc);
+      }
     });
   }
   layout.appendChild(paper);
