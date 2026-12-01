@@ -63,6 +63,26 @@ function showSurprise() {
     frame.appendChild(caption);
     layout.appendChild(frame);
   }
+  if (Array.isArray(item.gallery)) {
+    item.gallery.forEach(pic => {
+      const picUrl = pic.src && safeUrl(new URL(pic.src, location.href).href);
+      if (!picUrl) return;
+      const fig = document.createElement('figure');
+      fig.className = 'letter-photo-frame';
+      fig.style.marginTop = '16px';
+      const img = document.createElement('img');
+      img.src = picUrl;
+      img.alt = pic.caption || 'Recuerdo';
+      img.loading = 'lazy';
+      fig.appendChild(img);
+      if (pic.caption) {
+        const cap = document.createElement('figcaption');
+        cap.textContent = pic.caption;
+        fig.appendChild(cap);
+      }
+      paper.appendChild(fig);
+    });
+  }
   layout.appendChild(paper);
   content.appendChild(layout);
 
