@@ -33,7 +33,22 @@ Me recuerda a uno de esos días que nos quedábamos hasta super tarde hablando. 
     link: "",
     linkText: ""
   },
-  { title: "Un recuerdo nuestro", text: "Aquí puedes escribir un recuerdo bonito que hayáis vivido juntos.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { {
+    title: "3 cosas antes de que acabe el año ✨",
+    text: `Como ya estamos en diciembre y este año has hecho que se me pase super rápido. Ya que es día 3, he pensado en 3 cosas que quiero hacer contigo antes de que termine este año tan guay gracias a ti:
+
+1. Ir a ver las luces de Navidad contigo.
+2. Ver una peli juntos.
+3. Dormir juntos y ya que tengo e-book leer juntos un rato.
+
+Para que no sea yo el único que piensa, voy a hacerte trabajar un poco y quiero que me mandes las 3 cosas que tu querrías hacer, y seguro que antes de que acabe el año cumplimos con las 6, porque contigo cualquier plan es mi favorito. ❤️`,
+    image: "../imagenes/foto-dia-03.jpeg",
+    imageCaption: "Otro de esos días en los que sea el plan que sea el tiempo contigo se me pasa volando❤️",
+    imagePosition: "right",
+    signature: "Ibon",
+    link: "",
+    linkText: ""
+  },
   { title: "Nuestra canción", text: "Una canción que me recuerda a ti. Dale al enlace y escúchala pensando en nosotros.", image: "", link: "", linkText: "Escuchar nuestra canción ↗" },
   { title: "10 cosas que adoro de ti", text: "1. Tu sonrisa\n2. Tu forma de ser\n3. Cómo me miras\n4. Tu sentido del humor\n5. Tu cariño\n6. Tu voz\n7. Tu forma de abrazarme\n8. Tu energía\n9. Cómo me haces sentir\n10. Todo lo que eres.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Una foto especial", text: "Un momento que quiero guardar siempre.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
