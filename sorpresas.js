@@ -102,7 +102,7 @@ Así que es un recordatorio para que no se te olvide, que con mi memoria a mi fi
     imagePosition: "left",link: "", linkText: "" },
   { title: "Vuelta a la rutina", text: `Ya sé que lo que queda de mes es duro, pero bueno, ya sabes que siempre voy a estar para animarte, cuando quieras, darte un abrazo, hablar contigo.
     
-    Espero ser capaz de animarte y hacer que este mes se pase lo más rápido posible, que en nada ya es navidad (Aunque en navidad se acaba el mega calendario🥲), y ya verás como vienen muchas cosas chulas, te quiero mucho y ya sabes que estoy para lo que necesites y para hacer que tus días sean algo mejores😊.`, image: "../imagenes/foto-dia-09.jpeg", imageCaption: "Un recuerdo muy chulo❤️",
+    Espero ser capaz de animarte y hacer que este mes se pase lo más rápido posible, que en nada ya es navidad (Aunque en navidad se acaba el mega calendario🥲), y ya verás como vienen muchas cosas chulas, te quiero mucho y ya sabes que estoy para lo que necesites y para hacer que tus días sean algo mejores😊.`, image: "../imagenes/foto-dia-09.jpeg", imageCaption: "Uno de tantos momentos super buenos contigo❤️",
     imagePosition: "left", link: "", linkText: "" },
   { title: "Un mensaje para un mal día", text: "Si hoy no es tu día, recuerda que no tienes que poder con todo. Estoy aquí para ti, para escucharte, abrazarte y recordarte lo increíble que eres.", image: "../imagenes/foto-dia-09.jpeg", link: "", linkText: "" },
   { title: "Nuestro próximo destino", text: "Aquí puedes revelar una escapada, una excursión o un lugar al que quieras llevarla.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
