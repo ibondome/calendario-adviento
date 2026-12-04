@@ -63,7 +63,7 @@ Para que no sea yo el único que piensa, voy a hacerte trabajar un poco y quiero
     link: "",
     linkText: ""
   },
-{
+  {
     title: "A Benidorm ✈️",
     text: `Cuando leas esto seguramente ya estaremos de viaje a Benidorm o casi, así que tenía que aprovechar para poner esta foto (que podría haber entrado perfectamente en el ranking de ayer).
 
@@ -74,8 +74,28 @@ Estoy muy contento de que vengas al final y sé que van a ser unos días muy gua
     link: "",
     linkText: ""
   },
-  { title: "Una foto especial", text: "Un momento que quiero guardar siempre.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
-  { title: "Vale por un abrazo", text: "Este vale se puede canjear por un abrazo largo, de esos en los que no hace falta decir nada.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+{
+    title: "Vale por un masaje ✨",
+    text: `Ya es nuestro segundo día en Benidorm y seguro que me estás teniendo que aguantar mucho (ya sé que muchas veces soy hasta peor que los niños 😜).
+
+Así que, para compensar y que no se te haga tan duro, aquí tienes este comodín oficial: puedes canjearlo cuando quieras, sin fecha de caducidad. ¡Gracias por aguantarme! 🙃❤️`,
+    image: "../imagenes/foto-dia-06.jpg",
+    imageCaption: "Canjeable en cualquier momento ♥",
+    imagePosition: "right",
+    link: "",
+    linkText: ""
+  },
+  {
+    title: "Recordatorio❗",
+    text: `Ya penúltimo día de Benidorm, seguro que está siendo muy guay contigo, y para tener recuerdos del viaje nos tenemos que sacar alguna foto chula como la del año pasado..
+
+Así que es un recordatorio para que no se te olvide, que con mi memoria a mi fijo que si. Te quierooo ❤️`,
+    image: "../imagenes/foto-dia-07.jpeg",
+    imageCaption: "Un recuerdo muy chulo❤️",
+    imagePosition: "left",
+    link: "",
+    linkText: ""
+  },
   { title: "Un plan juntos", text: "Hoy toca elegir un plan para hacer juntos. ¡Tú eliges y yo invito!", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Lo que más me gusta de nosotros", text: "Escribe aquí qué es lo que más te gusta de vuestra relación.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Un mensaje para un mal día", text: "Si hoy no es tu día, recuerda que no tienes que poder con todo. Estoy aquí para ti, para escucharte, abrazarte y recordarte lo increíble que eres.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
