@@ -97,10 +97,14 @@ Así que es un recordatorio para que no se te olvide, que con mi memoria a mi fi
     linkText: ""
   },
   { title: "Dream Team", text: `Ya se acaba Benidorm, otro torneo en el que vamos juntos como monitores, haciendo equipo, por eso tenía que recordarte el buen equipo que hacemos 😜.
+  
   Tu eres la favorita de los niños, pero bueno, me tendré que conformar con seguir siendo tu favorito✌️, ya sabes que tu eres la mía😘`, image: "../imagenes/foto-dia-08.jpeg", imageCaption: "La foto es de hace un montón, pero aún así me gusta mucho",
     imagePosition: "left",link: "", linkText: "" },
-  { title: "Lo que más me gusta de nosotros", text: "Escribe aquí qué es lo que más te gusta de vuestra relación.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
-  { title: "Un mensaje para un mal día", text: "Si hoy no es tu día, recuerda que no tienes que poder con todo. Estoy aquí para ti, para escucharte, abrazarte y recordarte lo increíble que eres.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Vuelta a la rutina", text: `Ya sé que lo que queda de mes es duro, pero bueno, ya sabes que siempre voy a estar para animarte, cuando quieras, darte un abrazo, hablar contigo.
+    
+    Espero ser capaz de animarte y hacer que este mes se pase lo más rápido posible, que en nada ya es navidad (Aunque en navidad se acaba el mega calendario🥲), y ya verás como vienen muchas cosas chulas, te quiero mucho y ya sabes que estoy para lo que necesites y para hacer que tus días sean algo mejores😊.`, image: "../imagenes/foto-dia-09.jpeg", imageCaption: "Un recuerdo muy chulo❤️",
+    imagePosition: "left", link: "", linkText: "" },
+  { title: "Un mensaje para un mal día", text: "Si hoy no es tu día, recuerda que no tienes que poder con todo. Estoy aquí para ti, para escucharte, abrazarte y recordarte lo increíble que eres.", image: "../imagenes/foto-dia-09.jpeg", link: "", linkText: "" },
   { title: "Nuestro próximo destino", text: "Aquí puedes revelar una escapada, una excursión o un lugar al que quieras llevarla.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Un pequeño reto", text: "Reto de hoy: elegir una película, preparar algo rico y disfrutar de una tarde juntos.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Mi momento favorito", text: "Cuenta aquí uno de tus momentos favoritos con ella.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
