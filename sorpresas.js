@@ -63,7 +63,16 @@ Para que no sea yo el único que piensa, voy a hacerte trabajar un poco y quiero
     link: "",
     linkText: ""
   },
-  { title: "10 cosas que adoro de ti", text: "1. Tu sonrisa\n2. Tu forma de ser\n3. Cómo me miras\n4. Tu sentido del humor\n5. Tu cariño\n6. Tu voz\n7. Tu forma de abrazarme\n8. Tu energía\n9. Cómo me haces sentir\n10. Todo lo que eres.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  {
+    title: "A Benidorm ✈️",
+    text: `Cuando leas esto seguramente ya estaremos de viaje a Benidorm o casi, así que tenía que aprovechar para poner esta foto que podría haberla puesto perfectamente en las fotos de ayer.
+    Estoy muy contento de que vengas al final y estoy seguro de que van a ser unos días muy guays. Yo creo que el viaje del año pasado fue un poco cuando empezamos a pasar más tiempo juntos y nos vino muy bien, así que estoy seguro de que este será igual de bueno o aún mejor`,
+    image: "../imagenes/foto-dia-05.jpeg",
+    imageCaption: "Road to Benidorm ❤️",
+    imagePosition: "left",
+    link: "",
+    linkText: ""
+  },
   { title: "Una foto especial", text: "Un momento que quiero guardar siempre.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Vale por un abrazo", text: "Este vale se puede canjear por un abrazo largo, de esos en los que no hace falta decir nada.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Un plan juntos", text: "Hoy toca elegir un plan para hacer juntos. ¡Tú eliges y yo invito!", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
