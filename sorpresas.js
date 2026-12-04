@@ -63,10 +63,11 @@ Para que no sea yo el único que piensa, voy a hacerte trabajar un poco y quiero
     link: "",
     linkText: ""
   },
-  {
+{
     title: "A Benidorm ✈️",
-    text: `Cuando leas esto seguramente ya estaremos de viaje a Benidorm o casi, así que tenía que aprovechar para poner esta foto que podría haberla puesto perfectamente en las fotos de ayer.
-    Estoy muy contento de que vengas al final y estoy seguro de que van a ser unos días muy guays. Yo creo que el viaje del año pasado fue un poco cuando empezamos a pasar más tiempo juntos y nos vino muy bien, así que estoy seguro de que este será igual de bueno o aún mejor`,
+    text: `Cuando leas esto seguramente ya estaremos de viaje a Benidorm o casi, así que tenía que aprovechar para poner esta foto (que podría haber entrado perfectamente en el ranking de ayer).
+
+Estoy muy contento de que vengas al final y sé que van a ser unos días muy guays. El viaje del año pasado fue un poco cuando empezamos a pasar más tiempo juntos y nos vino súper bien, así que este seguro que es igual de bueno o incluso mejor. ❤️`,
     image: "../imagenes/foto-dia-05.jpeg",
     imageCaption: "Road to Benidorm ❤️",
     imagePosition: "left",
