@@ -76,9 +76,9 @@ Estoy muy contento de que vengas al final y sé que van a ser unos días muy gua
   },
 {
     title: "Vale por un masaje ✨",
-    text: `Ya es nuestro segundo día en Benidorm y seguro que me estás teniendo que aguantar mucho (ya sé que muchas veces soy hasta peor que los niños 😜).
+    text: `Ya es nuestro segundo día en Benidorm y seguro que me estás teniendo que aguantar mucho (ya sé que muchas veces soy hasta peor que los niños 😜). Además, justo hoy hacemos 7 meses juntos, 7 meses que me has estado aguantando😜, 7 meses que han sido super especiales para mi y estoy seguro de que los próximos lo seguirán siendo.
 
-Así que, para compensar y que no se te haga tan duro, aquí tienes este comodín oficial: puedes canjearlo cuando quieras, sin fecha de caducidad. ¡Gracias por aguantarme! 🙃❤️`,
+Así que por tener que aguantarme tanto tiempo, para compensar y que no se te haga tan duro, aquí tienes este vale, puedes canjearlo cuando quieras. ¡Gracias por aguantarme! 🙃❤️`,
     image: "../imagenes/foto-dia-06.jpg",
     imageCaption: "Canjeable en cualquier momento ♥",
     imagePosition: "right",
@@ -87,7 +87,7 @@ Así que, para compensar y que no se te haga tan duro, aquí tienes este comodí
   },
   {
     title: "Recordatorio❗",
-    text: `Ya penúltimo día de Benidorm, seguro que está siendo muy guay contigo, y para tener recuerdos del viaje nos tenemos que sacar alguna foto chula como la del año pasado..
+    text: `Ya penúltimo día de Benidorm, seguro que está siendo muy guay contigo, y para tener recuerdos del viaje nos tenemos que sacar alguna foto chula como la del año pasado.
 
 Así que es un recordatorio para que no se te olvide, que con mi memoria a mi fijo que si. Te quierooo ❤️`,
     image: "../imagenes/foto-dia-07.jpeg",
@@ -96,7 +96,9 @@ Así que es un recordatorio para que no se te olvide, que con mi memoria a mi fi
     link: "",
     linkText: ""
   },
-  { title: "Un plan juntos", text: "Hoy toca elegir un plan para hacer juntos. ¡Tú eliges y yo invito!", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Dream Team", text: `Ya se acaba Benidorm, otro torneo en el que vamos juntos como monitores, haciendo equipo, por eso tenía que recordarte el buen equipo que hacemos 😜.
+  Tu eres la favorita de los niños, pero bueno, me tendré que conformar con seguir siendo tu favorito✌️, ya sabes que tu eres la mía😘`, image: "../imagenes/foto-dia-08.jpeg", imageCaption: "La foto es de hace un montón, pero aún así me gusta mucho",
+    imagePosition: "left",link: "", linkText: "" },
   { title: "Lo que más me gusta de nosotros", text: "Escribe aquí qué es lo que más te gusta de vuestra relación.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Un mensaje para un mal día", text: "Si hoy no es tu día, recuerda que no tienes que poder con todo. Estoy aquí para ti, para escucharte, abrazarte y recordarte lo increíble que eres.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Nuestro próximo destino", text: "Aquí puedes revelar una escapada, una excursión o un lugar al que quieras llevarla.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
