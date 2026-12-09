@@ -108,7 +108,7 @@ Así que es un recordatorio para que no se te olvide, que con mi memoria a mi fi
     text: `Ya sabes que me encanta dormir contigo, me hace estar muy tranquilo y contento. Me encanta poder abrazarte, darte besos, darte la mano, en resumen me gusta todo, levantarme y verte al lado mío, verte tranquila, contenta. 
     
     Así que si aceptas me comprometo a que duermas bien y todo lo que quieras y a que lo hagas contenta. Te quieroo❤️`,
-    image: "../imagenes/foto-dia-10.jpeg",
+    image: "../imagenes/foto-dia-10.jpg",
     imageCaption: "Invitación de 10 😜",
     imagePosition: "right",
     link: "",
