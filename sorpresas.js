@@ -122,7 +122,7 @@ Así que es un recordatorio para que no se te olvide, que con mi memoria a mi fi
     link: "",
     linkText: "" },
   { title: "Otro día más juntos", text: `No sé si habrás ido a Santurtzi o no, sino seguramente estemos como en la foto, pero bueno estoy seguro que de cualquiera de las dos formas sacaremos un rato hoy para estar juntos y pasarnoslo super bien, como siempre`,
-    image: "../imagenes/foto-dia-11.jpeg",
+    image: "../imagenes/foto-dia-12.jpeg",
     imageCaption: "Si lees esto me debes un abrazo🙃",
     imagePosition: "right",
     link: "",
