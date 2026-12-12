@@ -129,7 +129,7 @@ Así que es un recordatorio para que no se te olvide, que con mi memoria a mi fi
     imagePosition: "right",
     link: "",
     linkText: "" },
-  {   {
+     {
     title: "Top 5 cosas que me encantan de ti ✨",
     text: `Para hoy algo diferente, ya hice un top de fotos así que hoy un top 5 de cosas que más me gustan de ti, aunque tienes muchísimas más cosas que me encantan:
 
@@ -145,7 +145,7 @@ En resumen, me encanta como eres y estar contigo, no cambies nunca👉👈. Te q
     imagePosition: "right",
     link: "",
     linkText: ""
-  }, },
+  },
   { title: "Una playlist para ti", text: "He preparado una lista de canciones para ti.", image: "", link: "", linkText: "Escuchar la playlist ↗" },
   { title: "Vale por una cita", text: "¡Hoy tienes una cita conmigo! El plan y la hora están por descubrir…", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Lo que quiero vivir contigo", text: "Escribe aquí algunas experiencias, viajes o momentos que te haga ilusión compartir.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
