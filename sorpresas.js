@@ -129,7 +129,23 @@ Así que es un recordatorio para que no se te olvide, que con mi memoria a mi fi
     imagePosition: "right",
     link: "",
     linkText: "" },
-  { title: "Mi momento favorito", text: "Cuenta aquí uno de tus momentos favoritos con ella.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  {   {
+    title: "Top 5 cosas que me encantan de ti ✨",
+    text: `Para hoy algo diferente, ya hice un top de fotos así que hoy un top 5 de cosas que más me gustan de ti, aunque tienes muchísimas más cosas que me encantan:
+
+1. Verte sonreír: Cada vez que te veo contenta y sonreír me haces estarlo a mi, me encanta verte contenta y tranquila, así que haré todo lo que pueda para que estés así todo el tiempo (espero que mientras lees esto estés sonriendo👉👈).
+2. Hacer planes contigo: Da igual el plan que sea que siempre consigues que me lo pase genial y que se me pase volando, ya lo sabes pero cualquier cosa contigo me encanta. A ver si consigues que nos lo pasemos igual de bien pero que se pase un poquito más lento😜.
+3. Tu sentido del humor: No sé como lo haces pero siempre consigues que estando contigo me ría, con cualquier broma que se te ocurre, cuando te voy a dar un beso y me soplas, cualquier cosa, me haces reír y estar muy a gusto contigo. .
+4. Cuando eres cariñosa: Ya que he puesto uno de mis love languages tenía que poner el otro, me encanta ser cariñoso contigo y que tu lo seas, darte besos, abrazarte, cualquier cosa, me hace sentir muy tranquilo.
+5. Cuando me miras: Es bastante simple, pero me gusta mucho que me mires, estar tranquilos tumbados, mirandonos (y ya si sonríes mucho mejor), me hace sentir muy tranquilo y como más conectado a ti, me encanta.
+
+En resumen, me encanta como eres y estar contigo, no cambies nunca👉👈. Te quiero muchísimo. ❤️`,
+    image: "../imagenes/foto-dia-13.jpeg",
+    imageCaption: "Ves como estás más guapa sonriendo ♥",
+    imagePosition: "right",
+    link: "",
+    linkText: ""
+  }, },
   { title: "Una playlist para ti", text: "He preparado una lista de canciones para ti.", image: "", link: "", linkText: "Escuchar la playlist ↗" },
   { title: "Vale por una cita", text: "¡Hoy tienes una cita conmigo! El plan y la hora están por descubrir…", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Lo que quiero vivir contigo", text: "Escribe aquí algunas experiencias, viajes o momentos que te haga ilusión compartir.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
