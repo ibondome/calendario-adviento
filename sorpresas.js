@@ -144,12 +144,18 @@ Así que es un recordatorio para que no se te olvide, que con mi memoria a mi fi
 5. Cuando me miras: Es algo simple, pero me gusta mucho que me mires cuando estamos tranquilos tumbados (y ya si sonríes, mucho mejor). Me hace sentir muy conectado a ti.
 
 En resumen, me encanta cómo eres y estar contigo, no cambies nunca 👉👈. Te quiero muchísimo. ❤️`,
-    image: "../imagenes/foto-dia-13.jpeg",
-    imageCaption: "Ves como estás más guapa sonriendo ♥",
-    imagePosition: "",
+    image: "",
+    gallery: [
+      { 
+        src: "../imagenes/foto-dia-13.jpeg", 
+        caption: "Ves como estás más guapa sonriendo ♥", 
+        description: "" 
+      }
+    ],
     link: "",
     linkText: ""
   },
+
 
   { title: "Una playlist para ti", text: "He preparado una lista de canciones para ti.", image: "", link: "", linkText: "Escuchar la playlist ↗" },
   { title: "Vale por una cita", text: "¡Hoy tienes una cita conmigo! El plan y la hora están por descubrir…", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
