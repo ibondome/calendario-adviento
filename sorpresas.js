@@ -129,23 +129,28 @@ Así que es un recordatorio para que no se te olvide, que con mi memoria a mi fi
     imagePosition: "right",
     link: "",
     linkText: "" },
-     {
+  {
     title: "Top 5 cosas que me encantan de ti ✨",
-    text: `Para hoy algo diferente, ya hice un top de fotos así que hoy un top 5 de cosas que más me gustan de ti, aunque tienes muchísimas más cosas que me encantan:
+    text: `Para hoy algo diferente: ya hice un top de fotos, así que hoy toca un top 5 de cosas que más me gustan de ti (aunque tienes muchísimas más que me encantan):
 
-1. Verte sonreír: Cada vez que te veo contenta y sonreír me haces estarlo a mi, me encanta verte contenta y tranquila, así que haré todo lo que pueda para que estés así todo el tiempo (espero que mientras lees esto estés sonriendo👉👈).
-2. Hacer planes contigo: Da igual el plan que sea que siempre consigues que me lo pase genial y que se me pase volando, ya lo sabes pero cualquier cosa contigo me encanta. A ver si consigues que nos lo pasemos igual de bien pero que se pase un poquito más lento😜.
-3. Tu sentido del humor: No sé como lo haces pero siempre consigues que estando contigo me ría, con cualquier broma que se te ocurre, cuando te voy a dar un beso y me soplas, cualquier cosa, me haces reír y estar muy a gusto contigo. .
-4. Cuando eres cariñosa: Ya que he puesto uno de mis love languages tenía que poner el otro, me encanta ser cariñoso contigo y que tu lo seas, darte besos, abrazarte, cualquier cosa, me hace sentir muy tranquilo.
-5. Cuando me miras: Es bastante simple, pero me gusta mucho que me mires, estar tranquilos tumbados, mirandonos (y ya si sonríes mucho mejor), me hace sentir muy tranquilo y como más conectado a ti, me encanta.
+1. Verte sonreír: Cada vez que te veo contenta y sonreír me haces estarlo a mí. Me encanta verte tranquila, así que haré todo lo que pueda para que estés así siempre (espero que mientras lees esto estés sonriendo 👉👈).
 
-En resumen, me encanta como eres y estar contigo, no cambies nunca👉👈. Te quiero muchísimo. ❤️`,
+2. Hacer planes contigo: Da igual el plan que sea, siempre consigues que me lo pase genial y que el tiempo se me pase volando. A ver si consigues que nos lo pasemos igual de bien pero que pase un poquito más lento 😜.
+
+3. Tu sentido del humor: No sé cómo lo haces, pero siempre consigues que me ría contigo con cualquier broma que se te ocurre, como cuando te voy a dar un beso y me soplas. Me haces estar muy a gusto.
+
+4. Cuando eres cariñosa: Ya que he puesto uno de mis love languages, tenía que poner el otro. Me encanta ser cariñoso contigo y que tú lo seas; darte besos o abrazarte me hace sentir súper tranquilo.
+
+5. Cuando me miras: Es algo simple, pero me gusta mucho que me mires cuando estamos tranquilos tumbados (y ya si sonríes, mucho mejor). Me hace sentir muy conectado a ti.
+
+En resumen, me encanta cómo eres y estar contigo, no cambies nunca 👉👈. Te quiero muchísimo. ❤️`,
     image: "../imagenes/foto-dia-13.jpeg",
     imageCaption: "Ves como estás más guapa sonriendo ♥",
-    imagePosition: "right",
+    imagePosition: "",
     link: "",
     linkText: ""
   },
+
   { title: "Una playlist para ti", text: "He preparado una lista de canciones para ti.", image: "", link: "", linkText: "Escuchar la playlist ↗" },
   { title: "Vale por una cita", text: "¡Hoy tienes una cita conmigo! El plan y la hora están por descubrir…", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Lo que quiero vivir contigo", text: "Escribe aquí algunas experiencias, viajes o momentos que te haga ilusión compartir.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
