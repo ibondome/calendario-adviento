@@ -93,7 +93,15 @@ if (Array.isArray(item.gallery)) {
   }
   layout.appendChild(paper);
   content.appendChild(layout);
-
+  const audioUrl = item.audio && safeUrl(new URL(item.audio, location.href).href);
+  if (audioUrl) {
+    const audioPlayer = document.createElement('audio');
+    audioPlayer.controls = true;
+    audioPlayer.src = audioUrl;
+    audioPlayer.style.width = '100%';
+    audioPlayer.style.marginTop = '16px';
+    content.appendChild(audioPlayer);
+  }
   const linkUrl = item.link && safeUrl(item.link);
   if (linkUrl) {
     const a = document.createElement('a');
