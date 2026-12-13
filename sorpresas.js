@@ -157,7 +157,9 @@ En resumen, me encanta cómo eres y estar contigo, no cambies nunca 👉👈. Te
   },
 
 
-  { title: "Una playlist para ti", text: "He preparado una lista de canciones para ti.", image: "", link: "", linkText: "Escuchar la playlist ↗" },
+  { title: "Ya no queda nada para navidad🥳", text: "Esta ya es la última semana entera antes de navidad, ya no queda nada, hoy quería recordarte un día super importante en nuestra relación que es el 20 de junio (seguramente no te venga a la cabeza el porqué) pero fue el día en el que te mandé el primer audio😜. Así que hoy para hacerlo algo diferente aquí tienes un audio con un mensaje para animarte el día",  audio: "../imagenes/audio-dia-14.mp3",
+    link: "",
+    linkText: "" },
   { title: "Vale por una cita", text: "¡Hoy tienes una cita conmigo! El plan y la hora están por descubrir…", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Lo que quiero vivir contigo", text: "Escribe aquí algunas experiencias, viajes o momentos que te haga ilusión compartir.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Una sorpresa", text: "Aquí puedes poner cualquier sorpresa que hayas preparado.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
