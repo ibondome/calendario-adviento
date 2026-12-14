@@ -173,7 +173,7 @@ En resumen, me encanta cómo eres y estar contigo, no cambies nunca 👉👈. Te
     imageCaption: "Habrá que volver a por más👉👈",
     imagePosition: "right",
     link: "",
-    linkText: "" }
+    linkText: "" },
   { title: "Lo que quiero vivir contigo", text: "Escribe aquí algunas experiencias, viajes o momentos que te haga ilusión compartir.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Una sorpresa", text: "Aquí puedes poner cualquier sorpresa que hayas preparado.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Tu mejor cualidad", text: "Hay muchísimas cosas especiales en ti, pero hoy quiero recordarte una: [escribe aquí su cualidad].", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
