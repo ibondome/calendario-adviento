@@ -160,20 +160,29 @@ En resumen, me encanta cómo eres y estar contigo, no cambies nunca 👉👈. Te
   { title: "Ya no queda nada para navidad🥳", text: "Esta ya es la última semana entera antes de navidad, ya no queda nada, hoy quería recordarte un día super importante en nuestra relación que es el 20 de junio (seguramente no te venga a la cabeza el porqué) pero fue el día en el que te mandé el primer audio😜. Así que hoy para hacerlo algo diferente aquí tienes un audio con un mensaje para animarte el día",  audio: "../imagenes/audio-dia-14.mp3",
     link: "",
     linkText: "" },
-  { title: "Planes guays💫", text: `Hoy para animarte un poco, que ya sé que te toca madrugar quería recordarte otro día en el madrugamos que estuvo muy guay, espero que hoy se te pase igual de rápido❤️.
-  
-  Fue el 7 de agosto, un día muy muy guay, no podía empezar de mejor forma que despertandome contigo, encima tuvimos las pastas árabes para desayunar, cogimos un bus y empezamos también de la mejor forma (Por lo menos para mi), que es obviamente con tortilla
-  
-  Luego fuimos a ponernos morenos y a pasar un rato de esos que tanto me gustan contigo, estar tranquilos juntos. Fuimos a comer rico y luego vimos como Coro comía su poke y nos contaba sus dramas argentinos, estuvo divertido
-  
-  Y luego estuvimos un rato de paseo, sin que te dieras cuenta😛 te compré dos super regalos (bueno de uno por lo menos no te enteraste), y luego después de que nos timaran fuimos a conocer a María con los super patos, y fuiste feliz con tu tarta.
-  
-  Para terminar, por si pasar un día contigo no había sido ya perfecto dormimos juntos otra vez. En resumen, unos de esos días que han sido mis favoritos contigo y que ojalá hacer muchos más planes así contigo. Te quierooo🫶`,
-    image: "../imagenes/foto-dia-15.jpeg",
-    imageCaption: "Habrá que volver a por más👉👈",
-    imagePosition: "right",
+  {
+    title: "Planes guays 💫",
+    text: `Hoy, para animarte un poco (que ya sé que te toca madrugar), quería recordar otro día en el que madrugamos y que salió redondo. Espero que hoy se te pase igual de rápido ❤️.
+
+Fue el 7 de agosto, un día increíble. No podía empezar de mejor forma que despertándome contigo; encima tuvimos pastas árabes para desayunar, cogimos un bus y empezamos la mañana como toca (por lo menos para mí), obviamente con tortilla.
+
+Luego fuimos a ponernos morenos y a pasar un rato de esos que tanto me gustan: estar tranquilos juntos. Comimos rico y después vimos cómo Coro se tomaba su poke mientras nos contaba sus dramas argentinos, fue muy divertido.
+
+Más tarde estuvimos de paseo y, sin que te dieras cuenta 😛, te compré dos regalazos (bueno, de uno por lo menos no te enteraste). Después de que nos timaran, fuimos a conocer a María con los patos y acabaste feliz con tu tarta.
+
+Para terminar, por si pasar el día contigo no había sido ya perfecto, dormimos juntos otra vez. En resumen, uno de mis días favoritos a tu lado y ojalá hagamos muchos más planes así. Te quierooo 🫶`,
+    image: "",
+    gallery: [
+      { 
+        src: "../imagenes/foto-dia-15.jpeg", 
+        caption: "Habrá que volver a por más 👉👈", 
+        description: "" 
+      }
+    ],
     link: "",
-    linkText: "" },
+    linkText: ""
+  },
+
   { title: "Lo que quiero vivir contigo", text: "Escribe aquí algunas experiencias, viajes o momentos que te haga ilusión compartir.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Una sorpresa", text: "Aquí puedes poner cualquier sorpresa que hayas preparado.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Tu mejor cualidad", text: "Hay muchísimas cosas especiales en ti, pero hoy quiero recordarte una: [escribe aquí su cualidad].", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
