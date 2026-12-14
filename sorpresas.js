@@ -169,7 +169,7 @@ En resumen, me encanta cómo eres y estar contigo, no cambies nunca 👉👈. Te
   Y luego estuvimos un rato de paseo, sin que te dieras cuenta😛 te compré dos super regalos (bueno de uno por lo menos no te enteraste), y luego después de que nos timaran fuimos a conocer a María con los super patos, y fuiste feliz con tu tarta.
   
   Para terminar, por si pasar un día contigo no había sido ya perfecto dormimos juntos otra vez. En resumen, unos de esos días que han sido mis favoritos contigo y que ojalá hacer muchos más planes así contigo. Te quierooo🫶`,
-    image: "../imagenes/foto-dia-14.jpeg",
+    image: "../imagenes/foto-dia-15.jpeg",
     imageCaption: "Habrá que volver a por más👉👈",
     imagePosition: "right",
     link: "",
