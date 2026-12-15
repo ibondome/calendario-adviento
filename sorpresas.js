@@ -183,7 +183,7 @@ Para terminar, por si pasar el día contigo no había sido ya perfecto, dormimos
     linkText: ""
   },
 
-  { title: "Más momentos guays contigo", text: `Hoy en vez de recordarte un día en especifico quería recordarte muchas noches que pasamos juntos hasta tarde hablando en los bancos de al lado de los apartamentos.
+  { title: "Más momentos guays contigo", text: `Hoy en vez de recordarte un día en especifico quería recordarte muchas noches que pasamos juntos hasta tarde hablando en los bancos de al lado de los apartamentos, ya sé que en el día 2 hablé un poco de esto pero han sido tantos momentos especiales contigo ahí que tenía que recordarte lo importante y buenos que fueron para mi.
   
   Son probablemente de los sitios en los que más tiempo hemos pasado juntos, a parte de frío hemos pasado muchos ratos muy divertidos, el tiempo contigo se me pasaba volando, tanto que de repente miraba el reloj y ya era la 1.
   
