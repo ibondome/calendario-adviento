@@ -183,7 +183,24 @@ Para terminar, por si pasar el día contigo no había sido ya perfecto, dormimos
     linkText: ""
   },
 
-  { title: "Lo que quiero vivir contigo", text: "Escribe aquí algunas experiencias, viajes o momentos que te haga ilusión compartir.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Más momentos guays contigo", text: `Hoy en vez de recordarte un día en especifico quería recordarte muchas noches que pasamos juntos hasta tarde hablando en los bancos de al lado de los apartamentos.
+  
+  Son probablemente de los sitios en los que más tiempo hemos pasado juntos, a parte de frío hemos pasado muchos ratos muy divertidos, el tiempo contigo se me pasaba volando, tanto que de repente miraba el reloj y ya era la 1.
+  
+  Íbamos a cenar y luego te acompañaba y nos quedabamos ahí sentados hablando o simplemente tranquilos, que ya sabes que me mucho estar así contigo. Además en esos bancos, han pasado cosas importantes para nosotros, como ese ⁶🤷‍♂️⁷ de mayo en el que empezamos a estar juntos o aquel día en el que casi nos pilla tu madre.
+  
+  En resumen, aunque haya pocos planes tan simples como ese hacías que esos momentos fueran mis favoritos y ójala repetirlos muchas veces más (Aunque si puede ser no con tanto frío), después de 15 días espero que ya te haya quedado claro, pero por si acaso te quiero mucho mucho mucho❤️`,
+    image: "",
+    gallery: [
+      { 
+        src: "../imagenes/foto-dia-02.jpeg", 
+        caption: "Gracias por tantos momentos guays🫶", 
+        description: "" 
+      }
+    ],
+    link: "",
+    linkText: ""
+  },
   { title: "Una sorpresa", text: "Aquí puedes poner cualquier sorpresa que hayas preparado.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Tu mejor cualidad", text: "Hay muchísimas cosas especiales en ti, pero hoy quiero recordarte una: [escribe aquí su cualidad].", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Un recuerdo en imágenes", text: "Una foto de uno de nuestros días favoritos.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
