@@ -201,24 +201,28 @@ Para terminar, por si pasar el día contigo no había sido ya perfecto, dormimos
     link: "",
     linkText: ""
   },
-  { title: "Valenciaaa", text: `Parece que ha pasado un montón pero hace 5 meses estábamos en Valencia, la verdad que antes de que llegara el día tenía muchas ganas de ir contigo, aunque tuviera que aguantar a muchos niños insoportables estar contigo me hacía tener ganas.
-  
-  Aunque tuvimos o tuve algún momento que mejor olvidar, aunque el del papo me hace mucha gracia todavía (No me mates👉👈) fue un viaje super super guay, pasamos un montón de tiempo juntos, dormimos juntos, te llevaste una obra de arte que ni Picasso hubiera hecho😜.
-  
-  Mi momento favorito era cuando acababan de empezar la ronda e íbamos juntos a estar tranquilos un rato, si algún día volvemos habrá que repetirlo a parte de los bancos de los apartamentos podría considerarse nuestro spot. 
-  
-  Además, no me podía olvidar del super concierto que me diste y aprovechar para decirte que me encanta escucharte❤️. En resumen, un viaje super guay y seguro que tenemos muchos más, te quierooo y animoooooooooooo🫶`,
+  {
+    title: "Valenciaaa",
+    text: `Parece que ha pasado un montón, pero hace 5 meses estábamos en Valencia. La verdad es que antes de que llegara el día tenía muchas ganas de ir contigo; aunque tuviera que aguantar a muchos niños insoportables, estar contigo me hacía tener ganas.
+
+Aunque tuvimos (o tuve) algún momento mejor olvidar —aunque el del papo me hace mucha gracia todavía (no me mates 👉👈)— fue un viaje súper guay: pasamos un montón de tiempo juntos, dormimos juntos y te llevaste una obra de arte que ni Picasso hubiera hecho 😜.
+
+Mi momento favorito era cuando acababa de empezar la ronda e íbamos juntos a estar tranquilos un rato. Si algún día volvemos habrá que repetirlo; aparte de los bancos de los apartamentos, podría considerarse nuestro spot.
+
+Además, no me podía olvidar del súper concierto que me diste y aprovechar para decirte que me encanta escucharte ❤️. En resumen, un viaje increíble y seguro que tenemos muchos más. Te quierooo y animoooooooooooo 🫶`,
     image: "",
     gallery: [
       { 
         src: "../imagenes/foto-dia-17.jpeg", 
         caption: "Me encanta esta foto❤️", 
-        description: "" 
+        description: "",
+        position: "right center"
       }
     ],
     link: "",
     linkText: ""
   },
+
   { title: "Tu mejor cualidad", text: "Hay muchísimas cosas especiales en ti, pero hoy quiero recordarte una: [escribe aquí su cualidad].", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Un recuerdo en imágenes", text: "Una foto de uno de nuestros días favoritos.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Vale por mimos", text: "Canjeable por una sesión ilimitada de mimos, besos y caricias. Sin fecha de caducidad.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
