@@ -74,6 +74,9 @@ if (Array.isArray(item.gallery)) {
       img.src = picUrl;
       img.alt = pic.caption || 'Recuerdo';
       img.loading = 'lazy';
+       if (pic.position) {
+        img.style.objectPosition = pic.position;
+      }
       fig.appendChild(img);
       if (pic.caption) {
         const cap = document.createElement('figcaption');
