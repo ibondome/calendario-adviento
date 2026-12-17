@@ -223,7 +223,17 @@ Además, no me podía olvidar del súper concierto que me diste y aprovechar par
     linkText: ""
   },
 
-  { title: "Tu mejor cualidad", text: "Hay muchísimas cosas especiales en ti, pero hoy quiero recordarte una: [escribe aquí su cualidad].", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Sleeep", text: `Como ya lo sabes me encanta dormir contigo, últimamente tenemos la suerte de poder hacerlo mucho pero ójala poder levantarme contigo todos los días.
+  Hoy a parte de invitarte a dormir, que ya sabes que me encantaría, quería recordarte esos días de verano que nos levantabamos juntos a las 11 estabamos tranquilos, veíamos pelis juntos (Admito que conseguiste que me gustara Camp Rock).
+
+Ójala volver por un par de días a esos momentos, me encantaba despertarme, abrazarte, desayunar contigo, sin nadie más. Solo los dos, tranquilos y eso me hacía estar muy muy contento. 
+
+Estoy seguro de que tendremos muchísimos días más así y ójala mañana sea uno de ellos, ya sé que tienes un día duro (Mucho animoooo😘), pero espero que recordar esos días tan guays que pasabamos juntos saque una sonrisa y te haga empezar el día más contenta, Te quierooo y mucho animo hoy🫶`, 
+     image: "../imagenes/foto-dia-18.jpg",
+    imageCaption: "Ya que hoy necesitas que te animen, me he vestido para ello😜",
+    imagePosition: "right",
+    link: "",
+    linkText: ""},
   { title: "Un recuerdo en imágenes", text: "Una foto de uno de nuestros días favoritos.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Vale por mimos", text: "Canjeable por una sesión ilimitada de mimos, besos y caricias. Sin fecha de caducidad.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Una carta para ti", text: "Escribe aquí una carta más larga y personal. ¡Hoy toca ponerse sentimental!", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
