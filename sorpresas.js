@@ -263,6 +263,11 @@ Estoy seguro de que tendremos muchísimos días más así y ójala mañana sea u
         description: "Como no tenía que poner el viaje a Bilbao, ya que además fui yo el que elegió la ruta, fue un viaje muy chulo, pasamos tiempo juntos, tuvimos tiempo para hablar de un montón de cosas, comimos rico, vimos sitios chulos y además acabamos el día durmiendo juntos. Me encanta hacer estos planes contigo así que ya haremos muchos muchos más.",
         position: "center center"
       },
+        { 
+        src: "../imagenes/foto-dia-19-4-1.jpeg", 
+        caption: "Me hacía gracia compararlas", 
+        position: "center center"
+      },
       { 
         src: "../imagenes/foto-dia-19-5.jpeg", 
         caption: "5.18 de julio ", 
