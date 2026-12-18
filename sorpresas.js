@@ -234,7 +234,46 @@ Estoy seguro de que tendremos muchísimos días más así y ójala mañana sea u
     imagePosition: "right",
     link: "",
     linkText: ""},
-  { title: "Un recuerdo en imágenes", text: "Una foto de uno de nuestros días favoritos.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  {
+    title: "Top 5 planes del año 🏆✨",
+    text: `Si hay suerte estarás leyendo esto conmigo antes o después de haber dormido juntos (Puedes aprovechar para darme un beso👉👈) y como ya va quedando poco para que se acabe el año quería hacer un top 5 de mejores planes o días que he pasado contigo (Difícil y fijo que no estás de acuerdo pero lo intento).`,
+    image: "",
+    gallery: [
+      { 
+        src: "../imagenes/foto-dia-19-1.jpeg", 
+        caption: "1. El 7 de agosto", 
+        description: "Como ya te dije hace un par de días el viaje a Donosti fue uno de mis días favoritos contigo (Me gustan todos mucho así que no me critiques mucho por el orden), despertarnos e irnos a dormir juntos, hacer un viaje super guay, conocer a tus amigas, fue un día super guay que la verdad que la única forma de mejorarlo hubiera sido que el día tuviera más horas para estar contigo",
+        position: "center center"
+      },
+      { 
+        src: "../imagenes/foto-dia-19-2.jpeg", 
+        caption: "2. El 2 de mayo", 
+        description: "Aunque sé que me hice un poco el duro para ir fue un día super guay, pasamos todo el día juntos (Ya de paso gané el torneo), pero lo mejor del día fue cuando volvimos y cenamos juntos, pasamos un rato juntos aunque estabamos cansados y además me escribiste una carta super super chula. En resumen un día díficl de mejorar y ójala tener muchos más así",
+        position: "center center"
+      },
+      { 
+        src: "../imagenes/foto-dia-19-3.jpeg", 
+        caption: "3. El 26 de septiembre", 
+        description: "Para que veas que eliges muy bien he puesto el día que elegiste tú el plan. Otro día que nos despertamos juntos😊, y a la tarde fuimos a ver el atardecer a un sitio muy chulo, pero mi parte favorita fue estar contigo tranquilos, casi en medio de la nada, hablando y sobre todo ganandote al dobble😜",
+        position: "center center"
+      },
+      { 
+        src: "../imagenes/foto-dia-19-4.jpeg", 
+        caption: "4. 3 de septiembre", 
+        description: "Como no tenía que poner el viaje a Bilbao, ya que además fui yo el que elegió la ruta, fue un viaje muy chulo, pasamos tiempo juntos, tuvimos tiempo para hablar de un montón de cosas, comimos rico, vimos sitios chulos y además acabamos el día durmiendo juntos. Me encanta hacer estos planes contigo así que ya haremos muchos muchos más.",
+        position: "center center"
+      },
+      { 
+        src: "../imagenes/foto-dia-19-5.jpeg", 
+        caption: "5.18 de julio ", 
+        description: "Valencia en general fue un viaje muy guay, pero si tuviera con un día sería este (Creo que he acertado la fecha pero no estoy 100% seguro), como todos los días en Valencia tuvimos tiempo para dar una vuelta juntos mientras jugaban y estar tranquilos un rato, que como ya te dije esos momentos contigo eran mi parte favorita del viaje. Mi momento favorito fue a la noche cuando dormimos juntos, ya que nos abrimos mucho y nos dijimos muchas cosas bonitas, y ya de paso aprovecho para recordarte que estoy muy enamorado de ti y que me encantas. Esos momentos juntos diciendonos cosas bonitas (Aunque me llames cursi) me encantan🫶",
+        position: "center center"
+      }
+    ],
+    link: "",
+    linkText: ""
+  },
+
   { title: "Vale por mimos", text: "Canjeable por una sesión ilimitada de mimos, besos y caricias. Sin fecha de caducidad.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Una carta para ti", text: "Escribe aquí una carta más larga y personal. ¡Hoy toca ponerse sentimental!", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Casi Navidad", text: "Ya queda muy poquito. Gracias por hacer que tantos días normales se conviertan en días especiales.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
