@@ -280,7 +280,22 @@ Estoy seguro de que tendremos muchísimos días más así y ójala mañana sea u
     linkText: ""
   },
 
-  { title: "Vale por mimos", text: "Canjeable por una sesión ilimitada de mimos, besos y caricias. Sin fecha de caducidad.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Domingooo", text: `Hoy ya es domingo, no queda nada para navidad, así que quiería recordarte los planes que hemos hecho muchos domingos, a parte de quedarnos a tomar algo, que has conseguido que sea un plan que me gusta mucho, hemos hecho muchas cosas más.
+  
+  Había que empezar por recordar el 9 de febrero, que fue uno de los primeros planes que hicimos solos, fuimos a ver las luces, a sacarnos fotos chulas y a pasar un rato muy guay juntos, un plan que me encantaría repetir este año (Así que reservate el 14 de febrero, que ya de paso es San Valentín)
+  
+  Y el otro domingo que te quería recordar como no tenía que ser el 1 de marzo, el día que poco a poco fue empezando nuestra relación, fuimos después de dar clase un rato a la Florida, estuvimos un rato hablando tranquilos y te acabé dando un beso (Y desde entonces no puedo parar😜), luego fuimos a cenar y estuvimos hasta las 6 de la mañana hablando en el coche. En resumen, un día muy especial para mí, igual de especial que te has vuelto para mi🫶`,
+    image: "",
+    gallery: [
+      { 
+        src: "../imagenes/foto-dia-20.jpeg", 
+        caption: "Gracias por tantos momentos guays🫶", 
+        description: "" 
+      }
+    ],
+    link: "",
+    linkText: ""
+  },
   { title: "Una carta para ti", text: "Escribe aquí una carta más larga y personal. ¡Hoy toca ponerse sentimental!", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Casi Navidad", text: "Ya queda muy poquito. Gracias por hacer que tantos días normales se conviertan en días especiales.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Un deseo para nosotros", text: "Escribe aquí un deseo bonito para el futuro de los dos.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
