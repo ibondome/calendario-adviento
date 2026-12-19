@@ -289,7 +289,7 @@ Estoy seguro de que tendremos muchísimos días más así y ójala mañana sea u
     gallery: [
       { 
         src: "../imagenes/foto-dia-20.jpeg", 
-        caption: "Gracias por tantos momentos guays🫶", 
+        caption: "Mira que chulo, tengo ganas de volver y de hacer muchísimos planes guays contigo🫶", 
         description: "" 
       }
     ],
