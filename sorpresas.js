@@ -296,12 +296,18 @@ Estoy seguro de que tendremos muchísimos días más así y ójala mañana sea u
     link: "",
     linkText: ""
   },
-  { title: "Animooo",  text: `Ya sé que hoy es lunes y te toca irte a Santander así que probablemente estés leyendo esto muy pronto, así que mucho animoooo. Hoy para alegrarte un poco`,
+  { title: "Animooo",  text: `Ya sé que hoy es lunes y te toca irte a Santander así que probablemente estés leyendo esto muy pronto, así que mucho animoooo. Hoy para alegrarte un poco quería recordarte una semana que pasamos juntos que yo creo que nos vino muy bien, me lo pasé genial y encima fue tu cumple. La semana de la casa rural
+  
+  Fue una semana super guay, pasamos mucho tiempo juntos, me hiciste ser un friki con la nintendo (Que por cierto en el 2027 me tengo que pasar el juego, proposito) nos reímos mucho y además pudimos dormir juntos todos los días. Ójala fuera así siempre.
+  
+  Además yo creo que nos vino muy bien, por ejemplo fue cuando empezamos a ser cariñosos delante de gente, que es algo que me gusta mucho, también pudimos hablar de muchas cosas. Y además, recibiste unos regalos super chulos (No sé de quién😜).
+  
+  En resumen, fue una semana super guay y me encantaría tener muchas más así, nos sirvió para mejorar en muchas cosas y para conocernos más. Te quiero mucho mucho y animooooooooooooooooooooooooooooooooooooooooooo y buen viajee🫶. `,
     image: "",
     gallery: [
       { 
-        src: "../imagenes/foto-dia-20.jpeg", 
-        caption: "Mira que chulo, tengo ganas de volver y de hacer muchísimos planes guays contigo🫶", 
+        src: "../imagenes/foto-dia-21.jpeg", 
+        caption: "Sales super mona en esta foto, me encantas🫶", 
         description: "" 
       }
     ],
