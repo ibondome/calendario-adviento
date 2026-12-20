@@ -296,7 +296,18 @@ Estoy seguro de que tendremos muchísimos días más así y ójala mañana sea u
     link: "",
     linkText: ""
   },
-  { title: "Una carta para ti", text: "Escribe aquí una carta más larga y personal. ¡Hoy toca ponerse sentimental!", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  { title: "Animooo",  text: `Ya sé que hoy es lunes y te toca irte a Santander así que probablemente estés leyendo esto muy pronto, así que mucho animoooo. Hoy para alegrarte un poco`,
+    image: "",
+    gallery: [
+      { 
+        src: "../imagenes/foto-dia-20.jpeg", 
+        caption: "Mira que chulo, tengo ganas de volver y de hacer muchísimos planes guays contigo🫶", 
+        description: "" 
+      }
+    ],
+    link: "",
+    linkText: ""
+  },
   { title: "Casi Navidad", text: "Ya queda muy poquito. Gracias por hacer que tantos días normales se conviertan en días especiales.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Un deseo para nosotros", text: "Escribe aquí un deseo bonito para el futuro de los dos.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Feliz Navidad, mi amor", text: "La última sorpresa… y quizá la más importante: tenerte en mi vida. Gracias por cada risa, cada abrazo y cada momento. Ojalá esta sea una de muchísimas Navidades juntos. Te quiero muchísimo. ❤️", image: "", link: "", linkText: "Abrir mi sorpresa ↗" }
