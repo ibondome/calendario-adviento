@@ -314,7 +314,139 @@ Estoy seguro de que tendremos muchísimos días más así y ójala mañana sea u
     link: "",
     linkText: ""
   },
-  { title: "Casi Navidad", text: "Ya queda muy poquito. Gracias por hacer que tantos días normales se conviertan en días especiales.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+  {
+    title: "Recap del año 🫶",
+    text: `Ya que solo quedan dos días para Navidad, tenía que aprovechar para hacer un resumen de nuestro año juntos, desde enero hemos tenido muchos momentos guays y voy a intentar resumirlos en esta página, gracias por tantos momentos y seguro que en 2027 tenemos muchos más 🫶. Espero sacarte una sonrisa y que te guste el recap❤️`,
+    image: "",
+    gallery: [
+      {
+        src: "../imagenes/foto-dia-22-01.jpeg",
+        caption: "✨ Enero",
+        description: "Enero fue un mes muy importante para nuestra relación, fuimos pasando más tiempo juntos, haciendo más planes solos y poco a poco empecé a pensar que quería estar contigo. Me encantaba (Y lo sigue haciendo) hacer planes contigo y empecé a conocerte más y a darme cuenta de lo especial que eres.\n\n
+          Este mes empezamos a hacer planes guays, para empezar el año fuimos a ver las luces y el belén juntos antes de ir a ver el de Reyes, además el día 28 (Día histórico) fue el primer sushi que fuimos juntos y aún más importante, el primer día que te convencí para ir a Olarizu, así que gracias por aceptar hacer planes que igual no te gustan tanto por mi😘",
+        position: "center center"
+      },
+      {
+        src: "../imagenes/foto-dia-22-02.jpeg",
+        caption: "✨ Febrero",
+        description: "Febrero estuvo muy guay también, seguimos pasando mucho tiempo juntos, nos veíamos 4 veces por semana, ibamos juntos a los escolares y ahí ya si que me di cuenta de que me gustabas, poco a poco empezamos a ser más cariñosos y a seguir conociéndonos más.
+        /n/n si tuviera que quedarme con un plan sería el día que fuimos a ver el festival de luces juntos, estuvo muy guay y no se me ocurre nadie mejor con quién ir a verlo que contigo, así que gracias por ese día tan guay",
+        position: "center center"
+      },
+      {
+        src: "../imagenes/foto-dia-22-03.jpeg",
+        caption: "✨ Marzo",
+        description: "Marzo fue cuando empezó todo de verdad, aunque los meses anteriores ya me iba dando cuenta de que me encantabas este fue el mes que realmente empezó todo.
+          /n/n Obviamente el primer día que tenía que poner era el 1 de marzo, cuando dimos (o di 😜) el primer paso y a partir de ahí nuestra relación ha ido creciendo mucho mucho (Y lo seguirá haciendo), además hicimos otros planes guays como ir a Deusto y conseguir que te lo pasaras bien jugando🙂. ",
+        position: "center center"
+      },
+      {
+        src: "../imagenes/foto-dia-22-04.jpeg",
+        caption: "✨ Abril",
+        description: "Abril fue otro mes con planes y momentos muy guays. Fuimos a Eibar juntos y nos lo pasamos super bien e hicimos un gran equipo juntos, también fue la primera de las muchas veces que te he dicho que te quiero mucho (Y aprovecho para recordartelo, te quiero muchísimo Ayala😘)/n/n
+          Además, no se me podía olvidar que fue la primera vez que vimos el atardecer juntos (En este mes te llegué a convencer para ir a Olarizu dos días😜), un plan que me gusta mucho, y mucho más si es contigo❤️",
+        position: "center center"
+      },
+      {
+        src: "../imagenes/foto-dia-22-05.jpeg",
+        caption: "✨ Mayo",
+        description: "Mayo fue el mes en el que empezamos a estar juntos oficialmente (De una forma un poco cutre por mi culpa). Tuvimos muchos días guays, noches hasta super tarde hablando en tus apartamentos y un montón de momentos super guays.
+          
+          /n/n Pero si tuviera que quedarme con mi día favorito, sería el 6, un día super guay y unos de mis favoritos contigo, me escribiste una carta super chula que todavía me gusta mucho leer (Gracias🫶). También hubo muchos días más que fueron importantes, por ejemplo, me enseñaste  a hacer pulseras (Que como viste en tu cumple ya soy un experto) 
+          
+        /n/n PD: Seguramente me mates por poner esta foto antes que otras chulas, pero si pusiera todo fotos aesthetic parecería que el calendario lo has hecho tu, le tengo que dar mi toque",
+        position: "center center"
+      },
+      {
+        src: "../imagenes/foto-dia-22-06.jpeg",
+        caption: "✨ ",
+        description: "Junio fue el comienzo de un verano super super guay, pasamos muchísimo tiempo juntos, hicimos muchos planes chulos, te mandé mi primer audio,...
+          
+          /n/n Pero otro día que estuvo muy guay y que además es muy importante es el 25, el día que hicimos nuestra primera tortilla juntos✌️, pero bueno a parte de la tortilla pasamos una día super guay juntos (Aunque tuvimos que aguantar a Lara y a mi hermana).",
+        position: "center center"
+      },
+  {
+    title: "Recap del año 🫶",
+    text: `Ya que solo quedan dos días para Navidad, tenía que aprovechar para hacer un resumen de nuestro año juntos. Desde enero hemos tenido muchos momentos guays y voy a intentar resumirlos en esta página. Gracias por tantos momentos; seguro que en 2027 tenemos muchos más 🫶. Espero sacarte una sonrisa y que te guste el recap ❤️`,
+    image: "",
+    gallery: [
+      {
+        src: "../imagenes/foto-dia-22-01.jpeg",
+        caption: "✨ Enero",
+        description: "Enero fue un mes muy importante para nuestra relación: fuimos pasando más tiempo juntos, haciendo más planes solos y poco a poco empecé a pensar que quería estar contigo. Me encantaba (y lo sigue haciendo) hacer planes contigo, y empecé a conocerte más y a darme cuenta de lo especial que eres.\n\nEste mes empezamos a hacer planes guays. Para empezar el año fuimos a ver las luces y el belén juntos antes de ir a ver el de Reyes; además, el día 28 (día histórico) fue el primer sushi al que fuimos juntos y, aún más importante, el primer día que te convencí para ir a Olarizu. Así que gracias por aceptar hacer planes que igual no te gustan tanto por mí 😘.",
+        position: "center center"
+      },
+      {
+        src: "../imagenes/foto-dia-22-02.jpeg",
+        caption: "✨ Febrero",
+        description: "Febrero estuvo muy guay también: seguimos pasando mucho tiempo juntos, nos veíamos 4 veces por semana, íbamos juntos a los escolares y ahí ya sí que me di cuenta de que me gustabas. Poco a poco empezamos a ser más cariñosos y a seguir conociéndonos más.\n\nSi tuviera que quedarme con un plan, sería el día que fuimos a ver el festival de luces juntos. Estuvo muy guay y no se me ocurre nadie mejor con quien ir a verlo que contigo, así que gracias por ese día tan guay.",
+        position: "center center"
+      },
+      {
+        src: "../imagenes/foto-dia-22-03.jpeg",
+        caption: "✨ Marzo",
+        description: "Marzo fue cuando empezó todo de verdad. Aunque los meses anteriores ya me iba dando cuenta de que me encantabas, este fue el mes en el que realmente empezó todo.\n\nObviamente, el primer día que tenía que poner era el 1 de marzo, cuando dimos (o di 😜) el primer paso, y a partir de ahí nuestra relación ha ido creciendo mucho mucho (y lo seguirá haciendo). Además, hicimos otros planes guays como ir a Deusto y conseguir que te lo pasaras bien jugando 🙂.",
+        position: "center center"
+      },
+      {
+        src: "../imagenes/foto-dia-22-04.jpeg",
+        caption: "✨ Abril",
+        description: "Abril fue otro mes con planes y momentos muy guays. Fuimos a Eibar juntos, nos lo pasamos súper bien e hicimos un gran equipo. También fue la primera de las muchas veces que te he dicho que te quiero mucho (y aprovecho para recordártelo: te quiero muchísimo, Ayala 😘).\n\nAdemás, no se me podía olvidar que fue la primera vez que vimos el atardecer juntos (en este mes te llegué a convencer para ir a Olarizu dos días 😜), un plan que me gusta mucho, y mucho más si es contigo ❤️.",
+        position: "center center"
+      },
+      {
+        src: "../imagenes/foto-dia-22-05.jpeg",
+        caption: "✨ Mayo",
+        description: "Mayo fue el mes en el que empezamos a estar juntos oficialmente (de una forma un poco cutre por mi culpa). Tuvimos muchos días guays, noches hasta súper tarde hablando en tus apartamentos y un montón de momentos increíbles.\n\nPero si tuviera que quedarme con mi día favorito, sería el 6: un día súper guay y uno de mis favoritos contigo. Me escribiste una carta chulísima que todavía me gusta mucho leer (gracias 🫶). También hubo muchos días más que fueron importantes; por ejemplo, me enseñaste a hacer pulseras (que, como viste en tu cumple, ya soy un experto).\n\nPD: Seguramente me mates por poner esta foto antes que otras chulas, pero si pusiera todo fotos aesthetic parecería que el calendario lo has hecho tú; le tengo que dar mi toque.",
+        position: "center center"
+      },
+      {
+        src: "../imagenes/foto-dia-22-06.jpeg",
+        caption: "✨ Junio",
+        description: "Junio fue el comienzo de un verano súper guay: pasamos muchísimo tiempo juntos, hicimos muchos planes chulos, te mandé mi primer audio...\n\nPero otro día que estuvo muy guay y que además es muy importante es el 25, el día que hicimos nuestra primera tortilla juntos ✌️. Aparte de la tortilla, pasamos un día genial (aunque tuvimos que aguantar a Lara y a mi hermana).",
+        position: "center center"
+      },
+      {
+        src: "../imagenes/foto-dia-22-07.jpeg",
+        caption: "✨ Julio",
+        description: "En julio quizás no nos vimos tantos días, pero entre ellos pasamos una semana súper guay juntos haciendo equipo.\n\nAunque este mes, como me fui a Polonia, no estuvimos tanto juntos, fue un mes muy guay. En Valencia pudimos hacer muchas cosas: nuestra primera mascarilla (que por cierto ya va tocando hacer otra), pintamos tazas juntos y tuvimos tiempo para conocernos mucho mejor. Un viaje que ojalá repetir, te quieroo 😘.",
+        position: "center center"
+      },
+      {
+        src: "../imagenes/foto-dia-22-08.jpeg",
+        caption: "✨ Agosto",
+        description: "Seguramente mi mes favorito de este año. Empezó con el Open, que fue una semana un poco intensa, pero aun así pudimos pasar bastante tiempo juntos y estuvo muy guay.\n\nA partir de esa semana seguimos haciendo planes chulos, dormimos juntos un montón de días, nos pusimos mascarillas, fuimos a la casa rural y por fin te pude dar mis regalos. Y no podía olvidarme del viaje a Donosti, que ha sido uno de mis días favoritos del año 😘.",
+        position: "center center"
+      },
+      {
+        src: "../imagenes/foto-dia-22-09.jpeg",
+        caption: "✨ Septiembre",
+        description: "Septiembre fue ya la vuelta a la rutina (por lo menos para mí), pero aun así pudimos seguir haciendo muchísimos planes chulos juntos.\n\nEl viaje a Bilbao me gustó mucho: ir a visitar la ciudad juntos, comer rico y pasar un día entero juntos, difícil de mejorar. Además, el 26 elegiste tú el plan y lo elegiste súper bien; me encantó ir a ver el atardecer contigo y pasar un rato tranquilos hablando y riéndonos 🫶.",
+        position: "center center"
+      },
+      {
+        src: "../imagenes/foto-dia-22-10.jpeg",
+        caption: "✨ Octubre",
+        description: "Octubre fue un mes bastante tranquilo. No hicimos ningún plan especial, pero aun así fue un mes que me gustó mucho y eso es en gran parte gracias a ti.\n\nPasamos los viernes juntos, los sábados por la mañana e hicimos algún plan diferente como ir a ver La bola negra. Pero para mí lo más importante es que, aunque fueran planes normales, solo por ser contigo se convirtieron en planes súper especiales que me gustaron mucho, así que graciasss.",
+        position: "center center"
+      },
+      {
+        src: "../imagenes/foto-dia-22-11.jpeg",
+        caption: "✨ Noviembre",
+        description: "Noviembre fue un mes muy especial, y no solo por ser mi cumple. Igual que en octubre, dormimos mucho juntos y viniste a comer dos veces con mi familia (ya sabes que siempre estás invitada y nos encanta que vengas 🫶).\n\nObviamente, si tengo que destacar un día es el de mi cumple. El día anterior cenamos Fuxiang, súper rico (que por cierto, tengo ganas de volver), y estuvimos un rato tranquilos en casa jugando al súper juego que me regalé a mí mismo. Pero claro, tengo que destacar el regalazo que me hiciste: aparte del termo, que me gusta mucho y lo uso un montón, el álbum me encantó, así que gracias por currártelo tanto otra vez, eres la mejor. Y luego el domingo fuimos a comer y pasamos prácticamente el día entero juntos; no se me ocurre mejor forma de pasar mi cumple ❤️.",
+        position: "center center"
+      },
+      {
+        src: "../imagenes/foto-dia-22-12.jpeg",
+        caption: "✨ Diciembre",
+        description: "El último mes de un año súper guay contigo. Ya sé que todavía no ha acabado y puede que tenga que actualizarlo con los planes que hagamos en lo que queda, pero hasta el momento está siendo un mes increíble.\n\nObviamente tengo que destacar el viaje a Benidorm, que me encantó: pasamos un montón de tiempo juntos, dormimos juntos y, aunque tuvimos que aguantar a todos los niños, esos momentos contigo hicieron que el viaje fuera difícil de mejorar. Otra cosa que destacaría han sido todos los sábados por la mañana que hemos pasado juntos; me encanta despertarme a tu lado y pasar un rato tranquilos, diría que es mi momento favorito de la semana.",
+        position: "center center"
+      }
+    ],
+    link: "",
+    linkText: ""
+  },
+
   { title: "Un deseo para nosotros", text: "Escribe aquí un deseo bonito para el futuro de los dos.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
   { title: "Feliz Navidad, mi amor", text: "La última sorpresa… y quizá la más importante: tenerte en mi vida. Gracias por cada risa, cada abrazo y cada momento. Ojalá esta sea una de muchísimas Navidades juntos. Te quiero muchísimo. ❤️", image: "", link: "", linkText: "Abrir mi sorpresa ↗" }
 ];
