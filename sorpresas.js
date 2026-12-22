@@ -397,6 +397,32 @@ Estoy seguro de que tendremos muchísimos días más así y ójala mañana sea u
   },
 
 
-  { title: "Un deseo para nosotros", text: "Escribe aquí un deseo bonito para el futuro de los dos.", image: "", link: "", linkText: "Abrir mi sorpresa ↗" },
+    {
+    title: "Último díaaaa 💫",
+    text: `Hoy ya es tu último día trabajando este año, así que mucho ánimooooo que ya no te queda nada😘. 
+    
+    Quería aprovechar para decirte que me alegro mucho de que estés contenta con el trabajo y en general. Que sepas que estoy muy orgulloso de ti.
+    
+    Estos dos meses que llevas trabajando ya se que han sido un poco intensos para ti, poco tiempo libre, poco descanso,... Así que gracias por dedicar tanto tiempo a pasarlo conmigo, lo valoro mucho mucho.
+    
+    Ya te lo he dicho muchas veces pero, que sepas que si en algún momento necesitas hablar o necesitas cualquier cosa en la que pueda ayudarte ya sabes que yo siempre estoy encantado. Ya sé que a veces tengo fallos, pero mi intención siempre es animarte y hacerte sentir lo mejor posible (Así que lo siento si en algún momento no lo he hecho👉👈).
+    
+    Es triste que el calendario se está acabando pero espero haber conseguido animarte estos días y haberte sacado una sonrisa🙂.
+    
+    Te quiero muchísimo
+    
+    Ibon🩵`,
+    image: "",
+    gallery: [
+      { 
+        src: "../imagenes/foto-dia-15.jpeg", 
+        caption: "Habrá que volver a por más 👉👈", 
+        description: "" 
+      }
+    ],
+    link: "",
+    linkText: ""
+  },
+
   { title: "Feliz Navidad, mi amor", text: "La última sorpresa… y quizá la más importante: tenerte en mi vida. Gracias por cada risa, cada abrazo y cada momento. Ojalá esta sea una de muchísimas Navidades juntos. Te quiero muchísimo. ❤️", image: "", link: "", linkText: "Abrir mi sorpresa ↗" }
 ];
