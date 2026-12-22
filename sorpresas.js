@@ -415,8 +415,8 @@ Estoy seguro de que tendremos muchísimos días más así y ójala mañana sea u
     image: "",
     gallery: [
       { 
-        src: "../imagenes/foto-dia-15.jpeg", 
-        caption: "Habrá que volver a por más 👉👈", 
+        src: "../imagenes/foto-dia-23.jpeg", 
+        caption: "Otra foto super chula", 
         description: "" 
       }
     ],
@@ -424,5 +424,5 @@ Estoy seguro de que tendremos muchísimos días más así y ójala mañana sea u
     linkText: ""
   },
 
-  { title: "Feliz Navidad, mi amor", text: "La última sorpresa… y quizá la más importante: tenerte en mi vida. Gracias por cada risa, cada abrazo y cada momento. Ojalá esta sea una de muchísimas Navidades juntos. Te quiero muchísimo. ❤️", image: "", link: "", linkText: "Abrir mi sorpresa ↗" }
+  { title: "Espero que te haya gustado", text: "Uy, se me ha olvidado escribirte el último día, tendré que dartelo en persona🙃. (Te quieroo💙)", image: "", link: "" }
 ];
